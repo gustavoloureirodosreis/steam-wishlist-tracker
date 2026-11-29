@@ -1,53 +1,39 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T16:53:22+00:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:56:49+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "King Skull, the Dark Lord",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852991195",
-      "date": "2026-11-27T19:49:44+00:00",
-      "appid": 2753900,
-      "name": "The King is Watching"
+      "title": "Go Next : Skins and more !",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852994137",
+      "date": "2026-11-28T21:01:44+00:00",
+      "appid": 5064170,
+      "name": "Go Next!"
     }
   ],
   "review_changes": [
     {
-      "appid": 1911610,
-      "name": "Windblown",
-      "old_pct": 93,
-      "new_pct": 92,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-11-27"
-    },
-    {
       "appid": 2552310,
       "name": "Dungeon Inn",
-      "old_pct": 87,
-      "new_pct": 84,
+      "old_pct": 84,
+      "new_pct": 87,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-11-27"
+      "since": "2026-11-28"
     },
     {
-      "appid": 4113940,
-      "name": "Sovereign Tower",
-      "old_pct": 96,
-      "new_pct": 97,
-      "old_label": "Overwhelmingly Positive",
-      "new_label": "Overwhelmingly Positive",
-      "since": "2026-11-27"
+      "appid": 3991790,
+      "name": "Attack of the Astrals",
+      "old_pct": 100,
+      "new_pct": 100,
+      "old_label": "Positive",
+      "new_label": "Very Positive",
+      "since": "2026-11-28"
     }
   ],
-  "wishlist_added": [
-    {
-      "appid": 2097230,
-      "name": "Turnip Boy Robs a Bank"
-    }
-  ],
+  "wishlist_added": [],
   "wishlist_removed": [],
   "fetch_failures": []
 }
