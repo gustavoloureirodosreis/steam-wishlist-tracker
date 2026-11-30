@@ -1,39 +1,101 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T16:56:49+00:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T21:25:24+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "Go Next : Skins and more !",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852994137",
-      "date": "2026-11-28T21:01:44+00:00",
+      "title": "We're nominated for The Game Awards - “PLAYERS' VOICE” award - votes now open!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853000120",
+      "date": "2026-11-30T18:15:28+00:00",
+      "appid": 1799840,
+      "name": "Queen's Domain"
+    },
+    {
+      "title": "Qin Shi Huang - The Great Unifier",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999081",
+      "date": "2026-11-30T14:07:24+00:00",
+      "appid": 2753900,
+      "name": "The King is Watching"
+    },
+    {
+      "title": "Patch 1.0.8",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998748",
+      "date": "2026-11-30T12:24:47+00:00",
+      "appid": 3991790,
+      "name": "Attack of the Astrals"
+    },
+    {
+      "title": "D-3 to launch! Nerissa's Ending Theme MV Reveal & DLC Info",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998001",
+      "date": "2026-11-30T08:00:55+00:00",
+      "appid": 2686570,
+      "name": "Waltz and Jam"
+    },
+    {
+      "title": "Patch notes, November 29",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852996823",
+      "date": "2026-11-29T21:22:51+00:00",
       "appid": 5064170,
       "name": "Go Next!"
+    },
+    {
+      "title": "Devlog Nov 26 - Demo, Art, Camp, Recruit, Vendor, Tool and more",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852996318",
+      "date": "2026-11-29T18:11:32+00:00",
+      "appid": 2004530,
+      "name": "Northern Saga"
     }
   ],
   "review_changes": [
     {
-      "appid": 2552310,
-      "name": "Dungeon Inn",
-      "old_pct": 84,
-      "new_pct": 87,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-11-28"
+      "appid": 1799840,
+      "name": "Queen's Domain",
+      "old_pct": 97,
+      "new_pct": 96,
+      "old_label": "Overwhelmingly Positive",
+      "new_label": "Overwhelmingly Positive",
+      "since": "2026-11-29"
     },
     {
       "appid": 3991790,
       "name": "Attack of the Astrals",
       "old_pct": 100,
-      "new_pct": 100,
-      "old_label": "Positive",
+      "new_pct": 97,
+      "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-11-28"
+      "since": "2026-11-29"
+    },
+    {
+      "appid": 4075620,
+      "name": "Combolands: Roguelike Citybuilder",
+      "old_pct": 98,
+      "new_pct": 97,
+      "old_label": "Overwhelmingly Positive",
+      "new_label": "Overwhelmingly Positive",
+      "since": "2026-11-29"
     }
   ],
-  "wishlist_added": [],
-  "wishlist_removed": [],
+  "wishlist_added": [
+    {
+      "appid": 4050260,
+      "name": "King's Haven"
+    },
+    {
+      "appid": 4838650,
+      "name": "The Cardian - Light the Shrines"
+    },
+    {
+      "appid": 2471390,
+      "name": "BloodRush: Undying Wish"
+    }
+  ],
+  "wishlist_removed": [
+    {
+      "appid": 3509380,
+      "name": "GrimKeep"
+    }
+  ],
   "fetch_failures": []
 }
