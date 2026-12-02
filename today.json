@@ -1,39 +1,74 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T03:12:52+00:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:48:23+00:00",
   "baseline": false,
   "controller_alerts": [],
-  "release_date_changes": [],
+  "release_date_changes": [
+    {
+      "appid": 3106270,
+      "name": "HELLCARD II",
+      "old": "Q1 2027",
+      "new": "Jan 21, 2027",
+      "firm": true,
+      "message": "HELLCARD II: release date 'Q1 2027' → 'Jan 21, 2027' (firm date)"
+    }
+  ],
   "new_announcements": [
     {
-      "title": "Patch 1.0.9",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001447",
-      "date": "2026-12-01T01:48:35+00:00",
-      "appid": 3991790,
-      "name": "Attack of the Astrals"
+      "title": "📜 Content Update - Robert The Bruce (Wallace Skin), New Emblems, Allies & more!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004803",
+      "date": "2026-12-01T19:07:06+00:00",
+      "appid": 1913120,
+      "name": "Tears of Metal"
+    },
+    {
+      "title": "The Long Road to Probably Stolen",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003344",
+      "date": "2026-12-01T13:03:10+00:00",
+      "appid": 4348910,
+      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim"
+    },
+    {
+      "title": "Cloudsphere Has Reached 15,000 Wishlists! ☁️🏴‍☠️",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003031",
+      "date": "2026-12-01T11:35:06+00:00",
+      "appid": 4485070,
+      "name": "Cloudsphere"
+    },
+    {
+      "title": "Enter the Chronosphere 0.148.22",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002027",
+      "date": "2026-12-01T06:05:52+00:00",
+      "appid": 1969810,
+      "name": "Enter the Chronosphere"
     }
   ],
   "review_changes": [
     {
-      "appid": 1911610,
-      "name": "Windblown",
-      "old_pct": 92,
-      "new_pct": 93,
+      "appid": 3991790,
+      "name": "Attack of the Astrals",
+      "old_pct": 97,
+      "new_pct": 96,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-11-30"
+      "since": "2026-12-01"
     },
     {
-      "appid": 2552310,
-      "name": "Dungeon Inn",
-      "old_pct": 87,
-      "new_pct": 88,
-      "old_label": "Very Positive",
+      "appid": 3156770,
+      "name": "Witchfire",
+      "old_pct": 95,
+      "new_pct": 94,
+      "old_label": "Overwhelmingly Positive",
       "new_label": "Very Positive",
-      "since": "2026-11-30"
+      "since": "2026-12-01"
     }
   ],
   "wishlist_added": [],
-  "wishlist_removed": [],
+  "wishlist_removed": [
+    {
+      "appid": 2732480,
+      "name": "Emery Hearts"
+    }
+  ],
   "fetch_failures": []
 }

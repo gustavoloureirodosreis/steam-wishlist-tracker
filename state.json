@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-01T03:12:52+00:00",
+  "last_run": "2026-12-02T05:48:23+00:00",
   "wishlist": {
     "1911610": {
       "name": "Windblown",
@@ -542,11 +542,6 @@
       "priority": 109,
       "date_added": 1777738380
     },
-    "2732480": {
-      "name": "Emery Hearts",
-      "priority": 110,
-      "date_added": 1780100140
-    },
     "4669960": {
       "name": "Dungeon Lurker",
       "priority": 111,
@@ -921,6 +916,13 @@
         "count": 3154,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": 94,
+        "count": 3169,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "1799840": [
@@ -1033,6 +1035,13 @@
         "date": "2026-12-01",
         "pct": 96,
         "count": 13925,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": 96,
+        "count": 13772,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
       }
@@ -1149,6 +1158,13 @@
         "count": 82,
         "label": "Very Positive",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": 96,
+        "count": 94,
+        "label": "Very Positive",
+        "scope": "all"
       }
     ],
     "1911610": [
@@ -1261,6 +1277,13 @@
         "date": "2026-12-01",
         "pct": 93,
         "count": 95,
+        "label": "Very Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": 93,
+        "count": 91,
         "label": "Very Positive",
         "scope": "recent"
       }
@@ -1377,6 +1400,13 @@
         "count": 316,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": 94,
+        "count": 313,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "2552310": [
@@ -1489,6 +1519,13 @@
         "date": "2026-12-01",
         "pct": 88,
         "count": 90,
+        "label": "Very Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": 88,
+        "count": 85,
         "label": "Very Positive",
         "scope": "recent"
       }
@@ -1605,6 +1642,13 @@
         "count": 113,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": 94,
+        "count": 111,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "4075620": [
@@ -1717,6 +1761,13 @@
         "date": "2026-12-01",
         "pct": 97,
         "count": 387,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": 97,
+        "count": 386,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
       }
@@ -1833,6 +1884,13 @@
         "count": 1085,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": 97,
+        "count": 1088,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
       }
     ],
     "1913120": [
@@ -1947,6 +2005,13 @@
         "count": 210,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": 96,
+        "count": 211,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
       }
     ],
     "2640090": [
@@ -2057,6 +2122,13 @@
       },
       {
         "date": "2026-12-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-02",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -2175,6 +2247,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2769570": [
@@ -2285,6 +2364,13 @@
       },
       {
         "date": "2026-12-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-02",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -2403,6 +2489,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2210150": [
@@ -2513,6 +2606,13 @@
       },
       {
         "date": "2026-12-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-02",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -2631,6 +2731,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2487330": [
@@ -2741,6 +2848,13 @@
       },
       {
         "date": "2026-12-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-02",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -2859,6 +2973,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2156800": [
@@ -2973,6 +3094,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-02",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "3484950": [
@@ -3027,6 +3155,13 @@
       },
       {
         "date": "2026-12-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-02",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -3532,11 +3667,6 @@
       "date": "Coming soon",
       "since": "2026-11-16"
     },
-    "3106270": {
-      "name": "HELLCARD II",
-      "date": "Q1 2027",
-      "since": "2026-11-16"
-    },
     "2685100": {
       "name": "NOIR BLOOM",
       "date": "2027",
@@ -3649,9 +3779,20 @@
     "release:2022640:Jan 21, 2027",
     "release:2322260:2027",
     "release:3015820:Jan 12, 2027",
+    "release:3106270:Jan 21, 2027",
     "release:3967230:January 2027"
   ],
   "alert_log": [
+    {
+      "date": "2026-12-02",
+      "type": "release",
+      "appid": 3106270,
+      "name": "HELLCARD II",
+      "old": "Q1 2027",
+      "new": "Jan 21, 2027",
+      "firm": true,
+      "message": "HELLCARD II: release date 'Q1 2027' → 'Jan 21, 2027' (firm date)"
+    },
     {
       "date": "2026-11-26",
       "type": "controller",
@@ -4829,6 +4970,10 @@
     "1850460852999081",
     "1850460853000120",
     "1850460853001447",
+    "1850460853002027",
+    "1850460853003031",
+    "1850460853003344",
+    "1850460853004803",
     "2436926440577560177",
     "5059268543351284637",
     "5129083846350964831",
