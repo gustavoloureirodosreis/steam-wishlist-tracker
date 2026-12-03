@@ -1,74 +1,125 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T05:48:23+00:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T10:16:08+00:00",
   "baseline": false,
   "controller_alerts": [],
-  "release_date_changes": [
-    {
-      "appid": 3106270,
-      "name": "HELLCARD II",
-      "old": "Q1 2027",
-      "new": "Jan 21, 2027",
-      "firm": true,
-      "message": "HELLCARD II: release date 'Q1 2027' → 'Jan 21, 2027' (firm date)"
-    }
-  ],
+  "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "📜 Content Update - Robert The Bruce (Wallace Skin), New Emblems, Allies & more!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004803",
-      "date": "2026-12-01T19:07:06+00:00",
+      "title": "Devlog #1: Getting Ready for Launch",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572136",
+      "date": "2026-12-03T09:09:39+00:00",
+      "appid": 4838650,
+      "name": "The Cardian - Light the Shrines"
+    },
+    {
+      "title": "Launch Celebration Discord Event: Pilgrim's Path",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572101",
+      "date": "2026-12-03T09:00:39+00:00",
+      "appid": 2686570,
+      "name": "Waltz and Jam"
+    },
+    {
+      "title": "Join our launch celebration events!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567571930",
+      "date": "2026-12-03T08:01:36+00:00",
+      "appid": 2686570,
+      "name": "Waltz and Jam"
+    },
+    {
+      "title": "Waltz and Jam is Out Now!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567571926",
+      "date": "2026-12-03T08:00:36+00:00",
+      "appid": 2686570,
+      "name": "Waltz and Jam"
+    },
+    {
+      "title": "Patch 1.0.11",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567571652",
+      "date": "2026-12-03T05:59:27+00:00",
+      "appid": 3991790,
+      "name": "Attack of the Astrals"
+    },
+    {
+      "title": "The Final Stretch - Blessed Be Thy Return",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570082",
+      "date": "2026-12-02T20:01:45+00:00",
+      "appid": 3156770,
+      "name": "Witchfire"
+    },
+    {
+      "title": "Patch Notes - v0.25.63161 - Hotfixes for multiplayer lobbies",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569999",
+      "date": "2026-12-02T19:34:20+00:00",
       "appid": 1913120,
       "name": "Tears of Metal"
     },
     {
-      "title": "The Long Road to Probably Stolen",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003344",
-      "date": "2026-12-01T13:03:10+00:00",
-      "appid": 4348910,
-      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim"
+      "title": "Announcing the beta branch for upcoming changes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569007",
+      "date": "2026-12-02T15:34:04+00:00",
+      "appid": 3991790,
+      "name": "Attack of the Astrals"
     },
     {
-      "title": "Cloudsphere Has Reached 15,000 Wishlists! ☁️🏴‍☠️",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003031",
-      "date": "2026-12-01T11:35:06+00:00",
-      "appid": 4485070,
-      "name": "Cloudsphere"
+      "title": "Patch 20261202.1 Notes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568254",
+      "date": "2026-12-02T12:17:22+00:00",
+      "appid": 3617620,
+      "name": "My Card Is Better Than Your Card!"
     },
     {
-      "title": "Enter the Chronosphere 0.148.22",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002027",
-      "date": "2026-12-01T06:05:52+00:00",
-      "appid": 1969810,
-      "name": "Enter the Chronosphere"
+      "title": "King Mycelius, The Mushroom Overlord",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568022",
+      "date": "2026-12-02T11:05:00+00:00",
+      "appid": 2753900,
+      "name": "The King is Watching"
+    },
+    {
+      "title": "The Guns & Dragons Demo Launches in February 2027!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567539",
+      "date": "2026-12-02T08:46:03+00:00",
+      "appid": 4687860,
+      "name": "Guns and Dragons"
+    },
+    {
+      "title": "D-1 to Launch! Release Time, Price, and FAQ",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567394",
+      "date": "2026-12-02T08:00:29+00:00",
+      "appid": 2686570,
+      "name": "Waltz and Jam"
     }
   ],
   "review_changes": [
     {
-      "appid": 3991790,
-      "name": "Attack of the Astrals",
-      "old_pct": 97,
-      "new_pct": 96,
+      "appid": 1911610,
+      "name": "Windblown",
+      "old_pct": 93,
+      "new_pct": 94,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-01"
+      "since": "2026-12-02"
     },
     {
-      "appid": 3156770,
-      "name": "Witchfire",
-      "old_pct": 95,
-      "new_pct": 94,
-      "old_label": "Overwhelmingly Positive",
+      "appid": 3991790,
+      "name": "Attack of the Astrals",
+      "old_pct": 96,
+      "new_pct": 97,
+      "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-01"
+      "since": "2026-12-02"
+    },
+    {
+      "appid": 3088700,
+      "name": "Driving Rogue",
+      "old_pct": 94,
+      "new_pct": 95,
+      "old_label": "Very Positive",
+      "new_label": "Overwhelmingly Positive",
+      "since": "2026-12-02"
     }
   ],
   "wishlist_added": [],
-  "wishlist_removed": [
-    {
-      "appid": 2732480,
-      "name": "Emery Hearts"
-    }
-  ],
+  "wishlist_removed": [],
   "fetch_failures": []
 }
