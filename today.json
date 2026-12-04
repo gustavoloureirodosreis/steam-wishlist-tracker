@@ -1,122 +1,151 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T10:16:08+00:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T17:00:12+00:00",
   "baseline": false,
   "controller_alerts": [],
-  "release_date_changes": [],
+  "release_date_changes": [
+    {
+      "appid": 3211720,
+      "name": "Erosion",
+      "old": "Coming soon",
+      "new": "Apr 2, 2027",
+      "firm": true,
+      "message": "Erosion: release date 'Coming soon' → 'Apr 2, 2027' (firm date)"
+    },
+    {
+      "appid": 3346320,
+      "name": "RE:Choice",
+      "old": "To be announced",
+      "new": "2027",
+      "firm": false,
+      "message": "RE:Choice: release date 'To be announced' → '2027'"
+    },
+    {
+      "appid": 1037170,
+      "name": "Maximum Thunderness",
+      "old": "Coming soon",
+      "new": "Jan 12, 2027",
+      "firm": true,
+      "message": "Maximum Thunderness: release date 'Coming soon' → 'Jan 12, 2027' (firm date)"
+    },
+    {
+      "appid": 3367950,
+      "name": "Five More Minutes",
+      "old": "Q1 2027",
+      "new": "Jan 29, 2027",
+      "firm": true,
+      "message": "Five More Minutes: release date 'Q1 2027' → 'Jan 29, 2027' (firm date)"
+    }
+  ],
   "new_announcements": [
     {
-      "title": "Devlog #1: Getting Ready for Launch",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572136",
-      "date": "2026-12-03T09:09:39+00:00",
-      "appid": 4838650,
-      "name": "The Cardian - Light the Shrines"
-    },
-    {
-      "title": "Launch Celebration Discord Event: Pilgrim's Path",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572101",
-      "date": "2026-12-03T09:00:39+00:00",
-      "appid": 2686570,
-      "name": "Waltz and Jam"
-    },
-    {
-      "title": "Join our launch celebration events!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567571930",
-      "date": "2026-12-03T08:01:36+00:00",
-      "appid": 2686570,
-      "name": "Waltz and Jam"
-    },
-    {
-      "title": "Waltz and Jam is Out Now!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567571926",
-      "date": "2026-12-03T08:00:36+00:00",
-      "appid": 2686570,
-      "name": "Waltz and Jam"
-    },
-    {
-      "title": "Patch 1.0.11",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567571652",
-      "date": "2026-12-03T05:59:27+00:00",
-      "appid": 3991790,
-      "name": "Attack of the Astrals"
-    },
-    {
-      "title": "The Final Stretch - Blessed Be Thy Return",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570082",
-      "date": "2026-12-02T20:01:45+00:00",
-      "appid": 3156770,
-      "name": "Witchfire"
-    },
-    {
-      "title": "Patch Notes - v0.25.63161 - Hotfixes for multiplayer lobbies",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569999",
-      "date": "2026-12-02T19:34:20+00:00",
-      "appid": 1913120,
-      "name": "Tears of Metal"
-    },
-    {
-      "title": "Announcing the beta branch for upcoming changes",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569007",
-      "date": "2026-12-02T15:34:04+00:00",
-      "appid": 3991790,
-      "name": "Attack of the Astrals"
-    },
-    {
-      "title": "Patch 20261202.1 Notes",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568254",
-      "date": "2026-12-02T12:17:22+00:00",
-      "appid": 3617620,
-      "name": "My Card Is Better Than Your Card!"
-    },
-    {
-      "title": "King Mycelius, The Mushroom Overlord",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568022",
-      "date": "2026-12-02T11:05:00+00:00",
+      "title": "Conquests: A Free Update Coming December 9",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578255",
+      "date": "2026-12-04T14:05:58+00:00",
       "appid": 2753900,
       "name": "The King is Watching"
     },
     {
-      "title": "The Guns & Dragons Demo Launches in February 2027!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567539",
-      "date": "2026-12-02T08:46:03+00:00",
-      "appid": 4687860,
-      "name": "Guns and Dragons"
+      "title": "0.7.3 Major Update: Torment, New Bosses, Cards, Character Abilities, Features",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577000",
+      "date": "2026-12-04T08:51:20+00:00",
+      "appid": 2483700,
+      "name": "HARMA"
     },
     {
-      "title": "D-1 to Launch! Release Time, Price, and FAQ",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567394",
-      "date": "2026-12-02T08:00:29+00:00",
-      "appid": 2686570,
-      "name": "Waltz and Jam"
+      "title": "Leaving early access Jan 20!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576389",
+      "date": "2026-12-04T04:47:31+00:00",
+      "appid": 1969810,
+      "name": "Enter the Chronosphere"
+    },
+    {
+      "title": "Dev Diary 8: New Character [Stellar] Is Here!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576314",
+      "date": "2026-12-04T04:10:36+00:00",
+      "appid": 4061170,
+      "name": "SlashZero"
+    },
+    {
+      "title": "Stellar Is Here! The New Character Playtest Is Now Live!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576295",
+      "date": "2026-12-04T04:00:36+00:00",
+      "appid": 4061170,
+      "name": "SlashZero"
+    },
+    {
+      "title": "Watch the Act 3: Minami Story Trailer",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576017",
+      "date": "2026-12-04T02:00:32+00:00",
+      "appid": 4260840,
+      "name": "STRANGER THAN HEAVEN"
+    },
+    {
+      "title": "Erosion launches on April 2!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575113",
+      "date": "2026-12-03T21:17:41+00:00",
+      "appid": 3211720,
+      "name": "Erosion"
+    },
+    {
+      "title": "Patch 1.0.68 - Cursor colors, reduced flashing and a few fixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575067",
+      "date": "2026-12-03T21:07:18+00:00",
+      "appid": 4618570,
+      "name": "Booster Pack Heroes"
+    },
+    {
+      "title": "New Game Mode - Temptations Challenges",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567574299",
+      "date": "2026-12-03T18:00:17+00:00",
+      "appid": 3100370,
+      "name": "Black Jacket"
+    },
+    {
+      "title": "When Things Go Wrong - The Alarm System",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573671",
+      "date": "2026-12-03T16:00:02+00:00",
+      "appid": 3258580,
+      "name": "Don't Wake the Beast"
+    },
+    {
+      "title": "BloodRush: Undying Wish - 1.0 Release",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573471",
+      "date": "2026-12-03T15:07:53+00:00",
+      "appid": 2471390,
+      "name": "BloodRush: Undying Wish"
+    },
+    {
+      "title": "The Perils of the Rift Update is OUT NOW! ⚔️",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573470",
+      "date": "2026-12-03T15:07:50+00:00",
+      "appid": 974480,
+      "name": "Echoes of Mystralia"
+    },
+    {
+      "title": "December Update - Major Overhaul!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572878",
+      "date": "2026-12-03T12:55:22+00:00",
+      "appid": 3166050,
+      "name": "Quite a Ride"
+    },
+    {
+      "title": "Asynchronous PVP - Global Gauntlet Mode",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572826",
+      "date": "2026-12-03T12:37:09+00:00",
+      "appid": 3858030,
+      "name": "Immortal Coil"
     }
   ],
   "review_changes": [
     {
       "appid": 1911610,
       "name": "Windblown",
-      "old_pct": 93,
-      "new_pct": 94,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-02"
-    },
-    {
-      "appid": 3991790,
-      "name": "Attack of the Astrals",
-      "old_pct": 96,
-      "new_pct": 97,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-02"
-    },
-    {
-      "appid": 3088700,
-      "name": "Driving Rogue",
       "old_pct": 94,
       "new_pct": 95,
       "old_label": "Very Positive",
-      "new_label": "Overwhelmingly Positive",
-      "since": "2026-12-02"
+      "new_label": "Very Positive",
+      "since": "2026-12-03"
     }
   ],
   "wishlist_added": [],
