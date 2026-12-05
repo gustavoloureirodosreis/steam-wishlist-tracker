@@ -1,154 +1,168 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T17:00:12+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T17:13:48+00:00",
   "baseline": false,
   "controller_alerts": [],
-  "release_date_changes": [
-    {
-      "appid": 3211720,
-      "name": "Erosion",
-      "old": "Coming soon",
-      "new": "Apr 2, 2027",
-      "firm": true,
-      "message": "Erosion: release date 'Coming soon' → 'Apr 2, 2027' (firm date)"
-    },
-    {
-      "appid": 3346320,
-      "name": "RE:Choice",
-      "old": "To be announced",
-      "new": "2027",
-      "firm": false,
-      "message": "RE:Choice: release date 'To be announced' → '2027'"
-    },
-    {
-      "appid": 1037170,
-      "name": "Maximum Thunderness",
-      "old": "Coming soon",
-      "new": "Jan 12, 2027",
-      "firm": true,
-      "message": "Maximum Thunderness: release date 'Coming soon' → 'Jan 12, 2027' (firm date)"
-    },
-    {
-      "appid": 3367950,
-      "name": "Five More Minutes",
-      "old": "Q1 2027",
-      "new": "Jan 29, 2027",
-      "firm": true,
-      "message": "Five More Minutes: release date 'Q1 2027' → 'Jan 29, 2027' (firm date)"
-    }
-  ],
+  "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "Conquests: A Free Update Coming December 9",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578255",
-      "date": "2026-12-04T14:05:58+00:00",
-      "appid": 2753900,
-      "name": "The King is Watching"
+      "title": "ROCKBEASTS is joining Choose Wisely! 🤘",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567581851",
+      "date": "2026-12-05T14:41:00+00:00",
+      "appid": 1445880,
+      "name": "ROCKBEASTS"
     },
     {
-      "title": "0.7.3 Major Update: Torment, New Bosses, Cards, Character Abilities, Features",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577000",
-      "date": "2026-12-04T08:51:20+00:00",
-      "appid": 2483700,
-      "name": "HARMA"
+      "title": "Minipatch 1.0.7",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567581797",
+      "date": "2026-12-05T14:31:27+00:00",
+      "appid": 4050260,
+      "name": "King's Haven"
     },
     {
-      "title": "Leaving early access Jan 20!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576389",
-      "date": "2026-12-04T04:47:31+00:00",
-      "appid": 1969810,
-      "name": "Enter the Chronosphere"
+      "title": "small bug fixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567581688",
+      "date": "2026-12-05T13:53:55+00:00",
+      "appid": 5064170,
+      "name": "Go Next!"
     },
     {
-      "title": "Dev Diary 8: New Character [Stellar] Is Here!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576314",
-      "date": "2026-12-04T04:10:36+00:00",
-      "appid": 4061170,
-      "name": "SlashZero"
+      "title": "Last chance to join the SacriFire Playtest!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580923",
+      "date": "2026-12-05T07:16:25+00:00",
+      "appid": 1661330,
+      "name": "SacriFire"
     },
     {
-      "title": "Stellar Is Here! The New Character Playtest Is Now Live!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576295",
-      "date": "2026-12-04T04:00:36+00:00",
-      "appid": 4061170,
-      "name": "SlashZero"
-    },
-    {
-      "title": "Watch the Act 3: Minami Story Trailer",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576017",
-      "date": "2026-12-04T02:00:32+00:00",
+      "title": "STRANGER THAN HEAVEN is Named a Most Wanted Game by PC Gamer",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580499",
+      "date": "2026-12-05T02:00:42+00:00",
       "appid": 4260840,
       "name": "STRANGER THAN HEAVEN"
     },
     {
-      "title": "Erosion launches on April 2!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575113",
-      "date": "2026-12-03T21:17:41+00:00",
-      "appid": 3211720,
-      "name": "Erosion"
+      "title": "Patch Notes (.1205) - Here’s some fixes! 🛠️",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580180",
+      "date": "2026-12-04T23:12:15+00:00",
+      "appid": 2713380,
+      "name": "Shadows of Chroma Tower"
     },
     {
-      "title": "Patch 1.0.68 - Cursor colors, reduced flashing and a few fixes",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575067",
-      "date": "2026-12-03T21:07:18+00:00",
-      "appid": 4618570,
-      "name": "Booster Pack Heroes"
+      "title": "Minipatch 1.0.6",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567579868",
+      "date": "2026-12-04T20:55:27+00:00",
+      "appid": 4050260,
+      "name": "King's Haven"
     },
     {
-      "title": "New Game Mode - Temptations Challenges",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567574299",
-      "date": "2026-12-03T18:00:17+00:00",
-      "appid": 3100370,
-      "name": "Black Jacket"
+      "title": "December 11: The Junker and new stock arrive!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567579788",
+      "date": "2026-12-04T20:26:51+00:00",
+      "appid": 4348910,
+      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim"
     },
     {
-      "title": "When Things Go Wrong - The Alarm System",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573671",
-      "date": "2026-12-03T16:00:02+00:00",
-      "appid": 3258580,
-      "name": "Don't Wake the Beast"
-    },
-    {
-      "title": "BloodRush: Undying Wish - 1.0 Release",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573471",
-      "date": "2026-12-03T15:07:53+00:00",
-      "appid": 2471390,
-      "name": "BloodRush: Undying Wish"
-    },
-    {
-      "title": "The Perils of the Rift Update is OUT NOW! ⚔️",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573470",
-      "date": "2026-12-03T15:07:50+00:00",
+      "title": "Echoes of Mystralia – Perils of the Rift HOTFIX – Patch 0.12.1.1",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567579779",
+      "date": "2026-12-04T20:25:46+00:00",
       "appid": 974480,
       "name": "Echoes of Mystralia"
     },
     {
-      "title": "December Update - Major Overhaul!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572878",
-      "date": "2026-12-03T12:55:22+00:00",
-      "appid": 3166050,
-      "name": "Quite a Ride"
+      "title": "Dev Diary #9 - Haven and Overworld Update",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567579633",
+      "date": "2026-12-04T19:51:23+00:00",
+      "appid": 2584400,
+      "name": "Beaten Path"
     },
     {
-      "title": "Asynchronous PVP - Global Gauntlet Mode",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572826",
-      "date": "2026-12-03T12:37:09+00:00",
-      "appid": 3858030,
-      "name": "Immortal Coil"
+      "title": "Minipatch 1.0.5",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567579590",
+      "date": "2026-12-04T19:33:35+00:00",
+      "appid": 4050260,
+      "name": "King's Haven"
+    },
+    {
+      "title": "👑 KING'S HAVEN 🃏 IS OUT NOW!!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567579280",
+      "date": "2026-12-04T18:00:18+00:00",
+      "appid": 4050260,
+      "name": "King's Haven"
+    },
+    {
+      "title": "Go Next patch notes, December 4",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567579023",
+      "date": "2026-12-04T17:07:31+00:00",
+      "appid": 5064170,
+      "name": "Go Next!"
+    },
+    {
+      "title": "Pick Your Duo – Contest Winners Announced! 🏆",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578918",
+      "date": "2026-12-04T16:43:26+00:00",
+      "appid": 3734220,
+      "name": "Guns of Eschaton"
+    },
+    {
+      "title": "Announcing Highland Gods – a fast paced roguelike RTS!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577249",
+      "date": "2026-12-04T09:59:06+00:00",
+      "appid": 5275570,
+      "name": "Highland Gods"
+    },
+    {
+      "title": "Guns of Eschaton Launches December 8 – Watch Our New Trailer! 🔥",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575540",
+      "date": "2026-12-03T23:05:21+00:00",
+      "appid": 3734220,
+      "name": "Guns of Eschaton"
+    },
+    {
+      "title": "OUR DECEMBER PLAYTEST IS LIVE NOW! ⚔️🔮",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573979",
+      "date": "2026-12-03T17:01:35+00:00",
+      "appid": 2713380,
+      "name": "Shadows of Chroma Tower"
     }
   ],
   "review_changes": [
     {
-      "appid": 1911610,
-      "name": "Windblown",
-      "old_pct": 94,
+      "appid": 1913120,
+      "name": "Tears of Metal",
+      "old_pct": 96,
       "new_pct": 95,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-03"
+      "old_label": "Overwhelmingly Positive",
+      "new_label": "Overwhelmingly Positive",
+      "since": "2026-12-04"
     }
   ],
-  "wishlist_added": [],
-  "wishlist_removed": [],
+  "wishlist_added": [
+    {
+      "appid": 2713380,
+      "name": "Shadows of Chroma Tower"
+    },
+    {
+      "appid": 5275570,
+      "name": "Highland Gods"
+    },
+    {
+      "appid": 3734220,
+      "name": "Guns of Eschaton"
+    }
+  ],
+  "wishlist_removed": [
+    {
+      "appid": 3699590,
+      "name": "Well Dweller"
+    },
+    {
+      "appid": 5145940,
+      "name": "The Crab is Walking"
+    },
+    {
+      "appid": 4660470,
+      "name": "Near Mint"
+    }
+  ],
   "fetch_failures": []
 }
