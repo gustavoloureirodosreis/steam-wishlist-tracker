@@ -1,91 +1,108 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T17:09:54+00:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:54:03+00:00",
   "baseline": false,
   "controller_alerts": [],
-  "release_date_changes": [],
+  "release_date_changes": [
+    {
+      "appid": 1661330,
+      "name": "SacriFire",
+      "old": "2026",
+      "new": "To be announced",
+      "firm": false,
+      "message": "SacriFire: release date '2026' → 'To be announced'"
+    }
+  ],
   "new_announcements": [
     {
-      "title": "Go Next patch notes, December 6",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567584859",
-      "date": "2026-12-06T17:04:19+00:00",
-      "appid": 5064170,
-      "name": "Go Next!"
+      "title": "Patch 1.0.1: Some Stars May Rise",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589166",
+      "date": "2026-12-07T21:55:14+00:00",
+      "appid": 2471390,
+      "name": "BloodRush: Undying Wish"
     },
     {
-      "title": "Minipatch 1.0.8",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567584065",
-      "date": "2026-12-06T11:07:07+00:00",
+      "title": "CALX - Demo Update #5",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587755",
+      "date": "2026-12-07T15:05:45+00:00",
+      "appid": 2022640,
+      "name": "CALX"
+    },
+    {
+      "title": "The Cardian - Light the Shrines Out Now 🛡️🃏",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587468",
+      "date": "2026-12-07T14:00:45+00:00",
+      "appid": 4838650,
+      "name": "The Cardian - Light the Shrines"
+    },
+    {
+      "title": "Enter the Chronosphere 0.148.23",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587148",
+      "date": "2026-12-07T12:04:37+00:00",
+      "appid": 1969810,
+      "name": "Enter the Chronosphere"
+    },
+    {
+      "title": "Patch Notes - New Unlockable Boards",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567585679",
+      "date": "2026-12-07T00:12:27+00:00",
+      "appid": 3858030,
+      "name": "Immortal Coil"
+    },
+    {
+      "title": "Patch 1.0.10 [Rerolls]",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567585234",
+      "date": "2026-12-06T19:53:45+00:00",
       "appid": 4050260,
       "name": "King's Haven"
     },
     {
-      "title": "Patch 0.40.5 - Final Demo update",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567582635",
-      "date": "2026-12-05T19:34:31+00:00",
-      "appid": 3714280,
-      "name": "FLASK"
-    },
-    {
-      "title": "Go Next update, December 5: livelier maps",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567582534",
-      "date": "2026-12-05T18:46:25+00:00",
-      "appid": 5064170,
-      "name": "Go Next!"
+      "title": "Minipatch 1.0.9",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567585026",
+      "date": "2026-12-06T18:28:53+00:00",
+      "appid": 4050260,
+      "name": "King's Haven"
     }
   ],
   "review_changes": [
     {
       "appid": 1911610,
       "name": "Windblown",
-      "old_pct": 95,
-      "new_pct": 94,
+      "old_pct": 94,
+      "new_pct": 95,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-05"
+      "since": "2026-12-06"
     },
     {
-      "appid": 2686570,
-      "name": "Waltz and Jam",
-      "old_pct": 98,
-      "new_pct": 97,
+      "appid": 2552310,
+      "name": "Dungeon Inn",
+      "old_pct": 88,
+      "new_pct": 89,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-05"
+      "since": "2026-12-06"
     },
     {
       "appid": 3156770,
       "name": "Witchfire",
-      "old_pct": 94,
-      "new_pct": 95,
-      "old_label": "Very Positive",
-      "new_label": "Overwhelmingly Positive",
-      "since": "2026-12-05"
-    },
-    {
-      "appid": 1913120,
-      "name": "Tears of Metal",
       "old_pct": 95,
       "new_pct": 94,
       "old_label": "Overwhelmingly Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-05"
+      "since": "2026-12-06"
+    },
+    {
+      "appid": 1913120,
+      "name": "Tears of Metal",
+      "old_pct": 94,
+      "new_pct": 91,
+      "old_label": "Very Positive",
+      "new_label": "Very Positive",
+      "since": "2026-12-06"
     }
   ],
   "wishlist_added": [],
-  "wishlist_removed": [
-    {
-      "appid": 2459550,
-      "name": "Emberward"
-    },
-    {
-      "appid": 2825880,
-      "name": "Death Howl"
-    },
-    {
-      "appid": 3734220,
-      "name": "Guns of Eschaton"
-    }
-  ],
+  "wishlist_removed": [],
   "fetch_failures": []
 }
