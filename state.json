@@ -1,46 +1,46 @@
 {
   "version": 1,
-  "last_run": "2026-12-11T04:23:11+00:00",
+  "last_run": "2026-12-12T04:10:42+00:00",
   "wishlist": {
+    "3156770": {
+      "name": "Witchfire",
+      "priority": 1,
+      "date_added": 1727227134
+    },
+    "2640090": {
+      "name": "Arcane Eats",
+      "priority": 2,
+      "date_added": 1749425364
+    },
     "1911610": {
       "name": "Windblown",
-      "priority": 1,
+      "priority": 3,
       "date_added": 1710763081
     },
     "2686570": {
       "name": "Waltz and Jam",
-      "priority": 2,
+      "priority": 4,
       "date_added": 1791491732
-    },
-    "2640090": {
-      "name": "Arcane Eats",
-      "priority": 3,
-      "date_added": 1749425364
     },
     "2784470": {
       "name": "9 Kings",
-      "priority": 4,
+      "priority": 5,
       "date_added": 1740760843
     },
     "2552310": {
       "name": "Dungeon Inn",
-      "priority": 5,
+      "priority": 6,
       "date_added": 1731608335
     },
     "3991790": {
       "name": "Attack of the Astrals",
-      "priority": 6,
+      "priority": 7,
       "date_added": 1792950988
     },
     "1799840": {
       "name": "Queen's Domain",
-      "priority": 7,
-      "date_added": 1793542140
-    },
-    "3156770": {
-      "name": "Witchfire",
       "priority": 8,
-      "date_added": 1727227134
+      "date_added": 1793542140
     },
     "3088700": {
       "name": "Driving Rogue",
@@ -786,6 +786,41 @@
       "name": "Junk Ark",
       "priority": 0,
       "date_added": 1796936489
+    },
+    "4231510": {
+      "name": "The Simpsons™: Hit & Run",
+      "priority": 0,
+      "date_added": 1796989600
+    },
+    "388860": {
+      "name": "Judas",
+      "priority": 0,
+      "date_added": 1796992540
+    },
+    "5785190": {
+      "name": "Ace Attorney: Next Chapter",
+      "priority": 0,
+      "date_added": 1796992557
+    },
+    "3225710": {
+      "name": "The Fall of Sil Myrrha",
+      "priority": 0,
+      "date_added": 1797009160
+    },
+    "2574710": {
+      "name": "Tales of the Abyss Reprise",
+      "priority": 0,
+      "date_added": 1797010208
+    },
+    "4029400": {
+      "name": "BioShock",
+      "priority": 0,
+      "date_added": 1797010529
+    },
+    "4708010": {
+      "name": "Mountkin",
+      "priority": 0,
+      "date_added": 1797027814
     }
   },
   "reviews": {
@@ -969,6 +1004,13 @@
         "date": "2026-12-11",
         "pct": 94,
         "count": 3223,
+        "label": "Very Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": 94,
+        "count": 3224,
         "label": "Very Positive",
         "scope": "recent"
       }
@@ -1155,6 +1197,13 @@
         "count": 11972,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": 96,
+        "count": 11770,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
       }
     ],
     "3991790": [
@@ -1337,6 +1386,13 @@
         "date": "2026-12-11",
         "pct": 98,
         "count": 174,
+        "label": "Very Positive",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": 98,
+        "count": 177,
         "label": "Very Positive",
         "scope": "all"
       }
@@ -1523,6 +1579,13 @@
         "count": 84,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": 93,
+        "count": 88,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "3156770": [
@@ -1705,6 +1768,13 @@
         "date": "2026-12-11",
         "pct": 94,
         "count": 343,
+        "label": "Very Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": 93,
+        "count": 375,
         "label": "Very Positive",
         "scope": "recent"
       }
@@ -1891,6 +1961,13 @@
         "count": 59,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": 87,
+        "count": 56,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "3088700": [
@@ -2075,6 +2152,13 @@
         "count": 100,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": 95,
+        "count": 95,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "4075620": [
@@ -2255,6 +2339,13 @@
       },
       {
         "date": "2026-12-11",
+        "pct": 97,
+        "count": 374,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-12",
         "pct": 97,
         "count": 374,
         "label": "Overwhelmingly Positive",
@@ -2443,6 +2534,13 @@
         "count": 1099,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": 97,
+        "count": 1098,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
       }
     ],
     "1913120": [
@@ -2623,6 +2721,13 @@
       },
       {
         "date": "2026-12-11",
+        "pct": 91,
+        "count": 223,
+        "label": "Very Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-12",
         "pct": 91,
         "count": 223,
         "label": "Very Positive",
@@ -2811,6 +2916,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "4260840": [
@@ -2991,6 +3103,13 @@
       },
       {
         "date": "2026-12-11",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-12",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -3179,6 +3298,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2090210": [
@@ -3359,6 +3485,13 @@
       },
       {
         "date": "2026-12-11",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-12",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -3547,6 +3680,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "3008640": [
@@ -3727,6 +3867,13 @@
       },
       {
         "date": "2026-12-11",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-12",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -3915,6 +4062,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "4729320": [
@@ -4095,6 +4249,13 @@
       },
       {
         "date": "2026-12-11",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-12",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -4283,6 +4444,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "3484950": [
@@ -4413,6 +4581,13 @@
         "count": 295,
         "label": "Very Positive",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-12",
+        "pct": 94,
+        "count": 313,
+        "label": "Very Positive",
+        "scope": "all"
       }
     ]
   },
@@ -4508,6 +4683,14 @@
     "5031560": {
       "name": "Junk Ark",
       "since": "2026-12-11"
+    },
+    "388860": {
+      "name": "Judas",
+      "since": "2026-12-12"
+    },
+    "2574710": {
+      "name": "Tales of the Abyss Reprise",
+      "since": "2026-12-12"
     }
   },
   "release_watch": {
@@ -4995,6 +5178,41 @@
       "name": "Junk Ark",
       "date": "To be announced",
       "since": "2026-12-11"
+    },
+    "4231510": {
+      "name": "The Simpsons™: Hit & Run",
+      "date": "To be announced",
+      "since": "2026-12-12"
+    },
+    "388860": {
+      "name": "Judas",
+      "date": "2027",
+      "since": "2026-12-12"
+    },
+    "5785190": {
+      "name": "Ace Attorney: Next Chapter",
+      "date": "To be announced",
+      "since": "2026-12-12"
+    },
+    "3225710": {
+      "name": "The Fall of Sil Myrrha",
+      "date": "To be announced",
+      "since": "2026-12-12"
+    },
+    "2574710": {
+      "name": "Tales of the Abyss Reprise",
+      "date": "2027",
+      "since": "2026-12-12"
+    },
+    "4029400": {
+      "name": "BioShock",
+      "date": "2028",
+      "since": "2026-12-12"
+    },
+    "4708010": {
+      "name": "Mountkin",
+      "date": "Q2 2027",
+      "since": "2026-12-12"
     }
   },
   "alerts_sent": [
@@ -5235,6 +5453,7 @@
     "1808061939467841",
     "1808061939510842",
     "1809235871562615",
+    "1809235871563524",
     "1810503566544454",
     "1810503566560241",
     "1810503566585919",
@@ -5292,6 +5511,7 @@
     "1817483467033591",
     "1817483467037276",
     "1817483467041454",
+    "1817483467049065",
     "1818118366170975",
     "1818118366177584",
     "1818118366185460",
@@ -6303,6 +6523,7 @@
     "1851095567567701",
     "1851095567568022",
     "1851095567568254",
+    "1851095567568440",
     "1851095567569007",
     "1851095567569850",
     "1851095567569999",
@@ -6378,9 +6599,30 @@
     "1851729137113454",
     "1851729137114095",
     "1851729137116355",
+    "1851729137116745",
     "1851729137116748",
     "1851729137116808",
     "1851729137116880",
+    "1851729137116895",
+    "1851729137116897",
+    "1851729137117139",
+    "1851729137117597",
+    "1851729137117951",
+    "1851729137118056",
+    "1851729137118421",
+    "1851729137118591",
+    "1851729137119232",
+    "1851729137119237",
+    "1851729137119282",
+    "1851729137119888",
+    "1851729137119934",
+    "1851729137120044",
+    "1851729137120066",
+    "1851729137120073",
+    "1851729137120124",
+    "1851729137120169",
+    "1851729137120642",
+    "1851729137121359",
     "2436926440577560177",
     "5059268543351284637",
     "5129083846350964831",
