@@ -1,226 +1,54 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T04:10:42+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T04:55:01+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
-  "new_announcements": [
-    {
-      "title": "The Chroma Tower will stay open for a little longer… ⏳",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137121359",
-      "date": "2026-12-11T21:41:40+00:00",
-      "appid": 2713380,
-      "name": "Shadows of Chroma Tower"
-    },
-    {
-      "title": "Launch Date Reveal",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120642",
-      "date": "2026-12-11T18:05:15+00:00",
-      "appid": 2640090,
-      "name": "Arcane Eats"
-    },
-    {
-      "title": "Panflip Letter: November 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120169",
-      "date": "2026-12-11T16:28:35+00:00",
-      "appid": 4338750,
-      "name": "Stack Order"
-    },
-    {
-      "title": "SPINE Development Blog: The Gun Fu Queen",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120124",
-      "date": "2026-12-11T16:16:46+00:00",
-      "appid": 1731290,
-      "name": "SPINE - This is Gun Fu"
-    },
-    {
-      "title": "Shroom Patch Notes: 0.7.5",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120073",
-      "date": "2026-12-11T16:07:12+00:00",
-      "appid": 3271280,
-      "name": "Shroom and Gloom"
-    },
-    {
-      "title": "Visit Kingswold",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120066",
-      "date": "2026-12-11T16:05:37+00:00",
-      "appid": 2769570,
-      "name": "Fable"
-    },
-    {
-      "title": "BioShock is Back",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120044",
-      "date": "2026-12-11T16:01:18+00:00",
-      "appid": 4029400,
-      "name": "BioShock"
-    },
-    {
-      "title": "Update 1.4.1",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119934",
-      "date": "2026-12-11T15:43:56+00:00",
-      "appid": 2753900,
-      "name": "The King is Watching"
-    },
-    {
-      "title": "New Gamplay Trailer – Watch Now!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119888",
-      "date": "2026-12-11T15:27:49+00:00",
-      "appid": 4708010,
-      "name": "Mountkin"
-    },
-    {
-      "title": "The Junker Update: Restocked & Reloaded",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119282",
-      "date": "2026-12-11T13:02:27+00:00",
-      "appid": 4348910,
-      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim"
-    },
-    {
-      "title": "Go Next patch notes, December 11",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119237",
-      "date": "2026-12-11T12:54:23+00:00",
-      "appid": 5064170,
-      "name": "Go Next!"
-    },
-    {
-      "title": "Dev Diary #10 - Combat Animations",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119232",
-      "date": "2026-12-11T12:52:59+00:00",
-      "appid": 2584400,
-      "name": "Beaten Path"
-    },
-    {
-      "title": "Release (1.0.4.677e92b692x00) - Dec 3, 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118591",
-      "date": "2026-12-11T09:42:44+00:00",
-      "appid": 3218570,
-      "name": "TANUKI: Pon's Summer"
-    },
-    {
-      "title": "New Ace Attorney Project Announced!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118421",
-      "date": "2026-12-11T08:56:01+00:00",
-      "appid": 5785190,
-      "name": "Ace Attorney: Next Chapter"
-    },
-    {
-      "title": "0.7.4 Major Update: Local Co-op Is Here",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118056",
-      "date": "2026-12-11T07:01:19+00:00",
-      "appid": 2483700,
-      "name": "HARMA"
-    },
-    {
-      "title": "TGAs News | Persona 6 Teased During Persona 30th Anniversary Performance",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137117951",
-      "date": "2026-12-11T06:25:20+00:00",
-      "appid": 2649560,
-      "name": "Persona 6"
-    },
-    {
-      "title": "The Rumors Are True — The Simpsons™: Hit & Run Is Coming Back!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137117597",
-      "date": "2026-12-11T04:38:10+00:00",
-      "appid": 4231510,
-      "name": "The Simpsons™: Hit & Run"
-    },
-    {
-      "title": "Tales of the Abyss Reprise - Announcement Trailer",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137117139",
-      "date": "2026-12-11T02:42:58+00:00",
-      "appid": 2574710,
-      "name": "Tales of the Abyss Reprise"
-    },
-    {
-      "title": "BioShock Memento Mori and BioShock (2028) revealed",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116897",
-      "date": "2026-12-11T01:38:13+00:00",
-      "appid": 4029400,
-      "name": "BioShock"
-    },
-    {
-      "title": "The Fall of Sil Myrrha - FAQ",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116895",
-      "date": "2026-12-11T01:38:08+00:00",
-      "appid": 3225710,
-      "name": "The Fall of Sil Myrrha"
-    },
-    {
-      "title": "We just unveiled The Fall of Sil Myrrha!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116745",
-      "date": "2026-12-11T00:55:06+00:00",
-      "appid": 3225710,
-      "name": "The Fall of Sil Myrrha"
-    }
-  ],
+  "new_announcements": [],
   "review_changes": [
     {
       "appid": 3156770,
       "name": "Witchfire",
-      "old_pct": 94,
-      "new_pct": 93,
+      "old_pct": 93,
+      "new_pct": 92,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-11"
+      "since": "2026-12-12"
     },
     {
       "appid": 1911610,
       "name": "Windblown",
+      "old_pct": 93,
+      "new_pct": 91,
+      "old_label": "Very Positive",
+      "new_label": "Very Positive",
+      "since": "2026-12-12"
+    },
+    {
+      "appid": 2686570,
+      "name": "Waltz and Jam",
       "old_pct": 94,
       "new_pct": 93,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-11"
-    },
-    {
-      "appid": 2552310,
-      "name": "Dungeon Inn",
-      "old_pct": 88,
-      "new_pct": 87,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-11"
+      "since": "2026-12-12"
     },
     {
       "appid": 3088700,
       "name": "Driving Rogue",
-      "old_pct": 96,
-      "new_pct": 95,
-      "old_label": "Overwhelmingly Positive",
+      "old_pct": 95,
+      "new_pct": 97,
+      "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-11"
+      "since": "2026-12-12"
     }
   ],
-  "wishlist_added": [
+  "wishlist_added": [],
+  "wishlist_removed": [
     {
-      "appid": 4231510,
-      "name": "The Simpsons™: Hit & Run"
-    },
-    {
-      "appid": 388860,
-      "name": "Judas"
-    },
-    {
-      "appid": 5785190,
-      "name": "Ace Attorney: Next Chapter"
-    },
-    {
-      "appid": 3225710,
-      "name": "The Fall of Sil Myrrha"
-    },
-    {
-      "appid": 2574710,
-      "name": "Tales of the Abyss Reprise"
-    },
-    {
-      "appid": 4029400,
-      "name": "BioShock"
-    },
-    {
-      "appid": 4708010,
-      "name": "Mountkin"
+      "appid": 3624140,
+      "name": "Wanderburg"
     }
   ],
-  "wishlist_removed": [],
   "fetch_failures": []
 }
