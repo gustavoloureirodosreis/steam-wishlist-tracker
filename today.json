@@ -1,54 +1,49 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T04:55:01+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T03:59:12+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
-  "new_announcements": [],
-  "review_changes": [
+  "new_announcements": [
     {
-      "appid": 3156770,
-      "name": "Witchfire",
-      "old_pct": 93,
-      "new_pct": 92,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-12"
+      "title": "SlashZero New Character Playtest Conclusion Announcement",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137127951",
+      "date": "2026-12-14T04:00:10+00:00",
+      "appid": 4061170,
+      "name": "SlashZero"
     },
+    {
+      "title": "The Demo Is Back, See What’s Changed! Version 0.9.0",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137127709",
+      "date": "2026-12-14T01:48:06+00:00",
+      "appid": 4198020,
+      "name": "Fame Or Folly"
+    },
+    {
+      "title": "Shroom Patch Notes: 0.7.7",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137125894",
+      "date": "2026-12-13T12:42:22+00:00",
+      "appid": 3271280,
+      "name": "Shroom and Gloom"
+    }
+  ],
+  "review_changes": [
     {
       "appid": 1911610,
       "name": "Windblown",
-      "old_pct": 93,
-      "new_pct": 91,
+      "old_pct": 91,
+      "new_pct": 89,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-12"
-    },
-    {
-      "appid": 2686570,
-      "name": "Waltz and Jam",
-      "old_pct": 94,
-      "new_pct": 93,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-12"
-    },
-    {
-      "appid": 3088700,
-      "name": "Driving Rogue",
-      "old_pct": 95,
-      "new_pct": 97,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-12"
+      "since": "2026-12-13"
     }
   ],
-  "wishlist_added": [],
-  "wishlist_removed": [
+  "wishlist_added": [
     {
-      "appid": 3624140,
-      "name": "Wanderburg"
+      "appid": 2285020,
+      "name": "Toxic Frontier"
     }
   ],
+  "wishlist_removed": [],
   "fetch_failures": []
 }
