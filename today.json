@@ -1,49 +1,79 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T03:59:12+00:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T05:08:36+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "SlashZero New Character Playtest Conclusion Announcement",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137127951",
-      "date": "2026-12-14T04:00:10+00:00",
-      "appid": 4061170,
-      "name": "SlashZero"
+      "title": "Enter the Chronosphere 0.148.26",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131761",
+      "date": "2026-12-15T03:37:35+00:00",
+      "appid": 1969810,
+      "name": "Enter the Chronosphere"
     },
     {
-      "title": "The Demo Is Back, See What’s Changed! Version 0.9.0",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137127709",
-      "date": "2026-12-14T01:48:06+00:00",
-      "appid": 4198020,
-      "name": "Fame Or Folly"
+      "title": "Queen's Domain version 1.01.08 patch",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130743",
+      "date": "2026-12-14T19:40:38+00:00",
+      "appid": 1799840,
+      "name": "Queen's Domain"
     },
     {
-      "title": "Shroom Patch Notes: 0.7.7",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137125894",
-      "date": "2026-12-13T12:42:22+00:00",
-      "appid": 3271280,
-      "name": "Shroom and Gloom"
+      "title": "✨⛰️ Our First Public Playtest Is LIVE! 🔔✨",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130193",
+      "date": "2026-12-14T17:15:33+00:00",
+      "appid": 4708010,
+      "name": "Mountkin"
+    },
+    {
+      "title": "Never's End Combat Demo Gets a Massive Update!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130147",
+      "date": "2026-12-14T17:04:28+00:00",
+      "appid": 1999930,
+      "name": "Never's End"
+    },
+    {
+      "title": "Combat Demo Patch 0.366.0",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130132",
+      "date": "2026-12-14T17:03:04+00:00",
+      "appid": 1999930,
+      "name": "Never's End"
+    },
+    {
+      "title": "Patch 1.0.2: Achieve Greatness",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129626",
+      "date": "2026-12-14T15:12:50+00:00",
+      "appid": 2471390,
+      "name": "BloodRush: Undying Wish"
+    },
+    {
+      "title": "Meet Yinsha, the Scorpion Battle Mistress!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129575",
+      "date": "2026-12-14T15:00:44+00:00",
+      "appid": 2348250,
+      "name": "13Z: The Zodiac Trials"
+    },
+    {
+      "title": "Hotfix 0.7.4.9 – Co-op, Combat, and Event Fixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128624",
+      "date": "2026-12-14T09:58:40+00:00",
+      "appid": 2483700,
+      "name": "HARMA"
     }
   ],
   "review_changes": [
     {
-      "appid": 1911610,
-      "name": "Windblown",
-      "old_pct": 91,
-      "new_pct": 89,
+      "appid": 2784470,
+      "name": "9 Kings",
+      "old_pct": 94,
+      "new_pct": 95,
       "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-13"
+      "new_label": "Overwhelmingly Positive",
+      "since": "2026-12-14"
     }
   ],
-  "wishlist_added": [
-    {
-      "appid": 2285020,
-      "name": "Toxic Frontier"
-    }
-  ],
+  "wishlist_added": [],
   "wishlist_removed": [],
   "fetch_failures": []
 }
