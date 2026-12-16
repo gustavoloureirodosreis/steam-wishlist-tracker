@@ -1,76 +1,55 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T05:08:36+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:44:17+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "Enter the Chronosphere 0.148.26",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131761",
-      "date": "2026-12-15T03:37:35+00:00",
-      "appid": 1969810,
-      "name": "Enter the Chronosphere"
+      "title": "Dev Log #3",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137135307",
+      "date": "2026-12-15T21:05:26+00:00",
+      "appid": 388860,
+      "name": "Judas"
     },
     {
-      "title": "Queen's Domain version 1.01.08 patch",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130743",
-      "date": "2026-12-14T19:40:38+00:00",
-      "appid": 1799840,
-      "name": "Queen's Domain"
+      "title": "Thanks for playing Erosion!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137135113",
+      "date": "2026-12-15T20:02:00+00:00",
+      "appid": 3211720,
+      "name": "Erosion"
     },
     {
-      "title": "✨⛰️ Our First Public Playtest Is LIVE! 🔔✨",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130193",
-      "date": "2026-12-14T17:15:33+00:00",
-      "appid": 4708010,
-      "name": "Mountkin"
+      "title": "We're LIVE NOW! Inside of Chroma Tower: Bugs, Builds & What's Next",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134846",
+      "date": "2026-12-15T18:40:35+00:00",
+      "appid": 2713380,
+      "name": "Shadows of Chroma Tower"
     },
     {
-      "title": "Never's End Combat Demo Gets a Massive Update!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130147",
-      "date": "2026-12-14T17:04:28+00:00",
-      "appid": 1999930,
-      "name": "Never's End"
+      "title": "Yooka-Laylee and the Impossible Lair - Definitive Edition: Out Now!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133598",
+      "date": "2026-12-15T14:00:54+00:00",
+      "appid": 3348210,
+      "name": "Super Yooka-Laylee Kart"
     },
     {
-      "title": "Combat Demo Patch 0.366.0",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130132",
-      "date": "2026-12-14T17:03:04+00:00",
-      "appid": 1999930,
-      "name": "Never's End"
-    },
-    {
-      "title": "Patch 1.0.2: Achieve Greatness",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129626",
-      "date": "2026-12-14T15:12:50+00:00",
-      "appid": 2471390,
-      "name": "BloodRush: Undying Wish"
-    },
-    {
-      "title": "Meet Yinsha, the Scorpion Battle Mistress!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129575",
-      "date": "2026-12-14T15:00:44+00:00",
-      "appid": 2348250,
-      "name": "13Z: The Zodiac Trials"
-    },
-    {
-      "title": "Hotfix 0.7.4.9 – Co-op, Combat, and Event Fixes",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128624",
-      "date": "2026-12-14T09:58:40+00:00",
-      "appid": 2483700,
-      "name": "HARMA"
+      "title": "ROCKBEASTS on Steam Deck? Sounds good to us 🤘",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133545",
+      "date": "2026-12-15T13:51:27+00:00",
+      "appid": 1445880,
+      "name": "ROCKBEASTS"
     }
   ],
   "review_changes": [
     {
-      "appid": 2784470,
-      "name": "9 Kings",
-      "old_pct": 94,
-      "new_pct": 95,
+      "appid": 2552310,
+      "name": "Dungeon Inn",
+      "old_pct": 87,
+      "new_pct": 89,
       "old_label": "Very Positive",
-      "new_label": "Overwhelmingly Positive",
-      "since": "2026-12-14"
+      "new_label": "Very Positive",
+      "since": "2026-12-15"
     }
   ],
   "wishlist_added": [],
