@@ -1,55 +1,124 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:44:17+00:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T15:05:13+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "Dev Log #3",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137135307",
-      "date": "2026-12-15T21:05:26+00:00",
-      "appid": 388860,
-      "name": "Judas"
+      "title": "Accolades Trailer and Discount",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730031",
+      "date": "2026-12-17T15:07:38+00:00",
+      "appid": 3218570,
+      "name": "TANUKI: Pon's Summer"
     },
     {
-      "title": "Thanks for playing Erosion!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137135113",
-      "date": "2026-12-15T20:02:00+00:00",
-      "appid": 3211720,
-      "name": "Erosion"
+      "title": "500,000 copies sold!!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729803",
+      "date": "2026-12-17T14:31:52+00:00",
+      "appid": 1799840,
+      "name": "Queen's Domain"
     },
     {
-      "title": "We're LIVE NOW! Inside of Chroma Tower: Bugs, Builds & What's Next",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134846",
-      "date": "2026-12-15T18:40:35+00:00",
-      "appid": 2713380,
-      "name": "Shadows of Chroma Tower"
+      "title": "Temptations run end stuck - bugfix",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728524",
+      "date": "2026-12-17T09:41:14+00:00",
+      "appid": 3100370,
+      "name": "Black Jacket"
     },
     {
-      "title": "Yooka-Laylee and the Impossible Lair - Definitive Edition: Out Now!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133598",
-      "date": "2026-12-15T14:00:54+00:00",
-      "appid": 3348210,
-      "name": "Super Yooka-Laylee Kart"
+      "title": "Hotfix r60081, r60107 — December 17th",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728215",
+      "date": "2026-12-17T08:03:11+00:00",
+      "appid": 2686570,
+      "name": "Waltz and Jam"
     },
     {
-      "title": "ROCKBEASTS on Steam Deck? Sounds good to us 🤘",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133545",
-      "date": "2026-12-15T13:51:27+00:00",
-      "appid": 1445880,
-      "name": "ROCKBEASTS"
+      "title": "The Final Stretch - Story and Your Save Games",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726653",
+      "date": "2026-12-16T22:06:05+00:00",
+      "appid": 3156770,
+      "name": "Witchfire"
+    },
+    {
+      "title": "Year-End: New Bundles and an Update on Neath",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726436",
+      "date": "2026-12-16T20:45:51+00:00",
+      "appid": 3749830,
+      "name": "Neath"
+    },
+    {
+      "title": "Patch 1.0.14",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726146",
+      "date": "2026-12-16T19:12:38+00:00",
+      "appid": 3991790,
+      "name": "Attack of the Astrals"
+    },
+    {
+      "title": "Minipatch 1.0.12",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726079",
+      "date": "2026-12-16T18:56:41+00:00",
+      "appid": 4050260,
+      "name": "King's Haven"
+    },
+    {
+      "title": "Dev Blog: Multiplayer in Mossport",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725401",
+      "date": "2026-12-16T16:47:55+00:00",
+      "appid": 1846700,
+      "name": "Witchbrook"
+    },
+    {
+      "title": "Update 1.4.2",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724679",
+      "date": "2026-12-16T13:46:46+00:00",
+      "appid": 2753900,
+      "name": "The King is Watching"
+    },
+    {
+      "title": "Tales of the Abyss Reprise | From Abyss to Reprise - Tales Untold #1",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723566",
+      "date": "2026-12-16T08:10:10+00:00",
+      "appid": 2574710,
+      "name": "Tales of the Abyss Reprise"
     }
   ],
   "review_changes": [
     {
-      "appid": 2552310,
-      "name": "Dungeon Inn",
-      "old_pct": 87,
-      "new_pct": 89,
+      "appid": 3156770,
+      "name": "Witchfire",
+      "old_pct": 92,
+      "new_pct": 91,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-15"
+      "since": "2026-12-16"
+    },
+    {
+      "appid": 1911610,
+      "name": "Windblown",
+      "old_pct": 89,
+      "new_pct": 87,
+      "old_label": "Very Positive",
+      "new_label": "Very Positive",
+      "since": "2026-12-16"
+    },
+    {
+      "appid": 2552310,
+      "name": "Dungeon Inn",
+      "old_pct": 89,
+      "new_pct": 87,
+      "old_label": "Very Positive",
+      "new_label": "Very Positive",
+      "since": "2026-12-16"
+    },
+    {
+      "appid": 1913120,
+      "name": "Tears of Metal",
+      "old_pct": 91,
+      "new_pct": 92,
+      "old_label": "Very Positive",
+      "new_label": "Very Positive",
+      "since": "2026-12-16"
     }
   ],
   "wishlist_added": [],
