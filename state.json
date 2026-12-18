@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-17T15:05:13+00:00",
+  "last_run": "2026-12-18T15:00:28+00:00",
   "wishlist": {
     "3156770": {
       "name": "Witchfire",
@@ -821,6 +821,11 @@
       "name": "Toxic Frontier",
       "priority": 0,
       "date_added": 1797192272
+    },
+    "4938940": {
+      "name": "Coinflict",
+      "priority": 0,
+      "date_added": 1797595046
     }
   },
   "reviews": {
@@ -1046,6 +1051,13 @@
         "date": "2026-12-17",
         "pct": 95,
         "count": 2862,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": 96,
+        "count": 2797,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
       }
@@ -1274,6 +1286,13 @@
         "count": 11267,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": 96,
+        "count": 11170,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
       }
     ],
     "3991790": [
@@ -1498,6 +1517,13 @@
         "date": "2026-12-17",
         "pct": 98,
         "count": 190,
+        "label": "Very Positive",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": 98,
+        "count": 193,
         "label": "Very Positive",
         "scope": "all"
       }
@@ -1726,6 +1752,13 @@
         "count": 97,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": 86,
+        "count": 96,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "3156770": [
@@ -1952,6 +1985,13 @@
         "count": 622,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": 90,
+        "count": 656,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "2552310": [
@@ -2174,6 +2214,13 @@
       },
       {
         "date": "2026-12-17",
+        "pct": 87,
+        "count": 57,
+        "label": "Very Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-18",
         "pct": 87,
         "count": 57,
         "label": "Very Positive",
@@ -2404,6 +2451,13 @@
         "count": 87,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": 97,
+        "count": 88,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "4075620": [
@@ -2628,6 +2682,13 @@
         "date": "2026-12-17",
         "pct": 97,
         "count": 361,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": 97,
+        "count": 368,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
       }
@@ -2856,6 +2917,13 @@
         "count": 1087,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": 97,
+        "count": 1092,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
       }
     ],
     "1913120": [
@@ -3082,6 +3150,13 @@
         "count": 221,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": 92,
+        "count": 226,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "2640090": [
@@ -3304,6 +3379,13 @@
       },
       {
         "date": "2026-12-17",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-18",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -3534,6 +3616,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2769570": [
@@ -3756,6 +3845,13 @@
       },
       {
         "date": "2026-12-17",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-18",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -3986,6 +4082,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2210150": [
@@ -4208,6 +4311,13 @@
       },
       {
         "date": "2026-12-17",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-18",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -4438,6 +4548,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2487330": [
@@ -4660,6 +4777,13 @@
       },
       {
         "date": "2026-12-17",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-18",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -4890,6 +5014,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2156800": [
@@ -5116,6 +5247,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "3484950": [
@@ -5288,6 +5426,13 @@
         "count": 444,
         "label": "Very Positive",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-18",
+        "pct": 93,
+        "count": 462,
+        "label": "Very Positive",
+        "scope": "all"
       }
     ]
   },
@@ -5395,6 +5540,10 @@
     "3106270": {
       "name": "HELLCARD II",
       "since": "2026-12-13"
+    },
+    "4938940": {
+      "name": "Coinflict",
+      "since": "2026-12-18"
     }
   },
   "release_watch": {
@@ -5927,6 +6076,11 @@
       "name": "ReVamp",
       "date": "Q2 2027",
       "since": "2026-12-16"
+    },
+    "4938940": {
+      "name": "Coinflict",
+      "date": "To be announced",
+      "since": "2026-12-18"
     }
   },
   "alerts_sent": [
@@ -7373,6 +7527,26 @@
     "1852363463728524",
     "1852363463729803",
     "1852363463730031",
+    "1852363463730459",
+    "1852363463730620",
+    "1852363463730641",
+    "1852363463731895",
+    "1852363463732414",
+    "1852363463732571",
+    "1852363463732746",
+    "1852363463732799",
+    "1852363463733234",
+    "1852363463733547",
+    "1852363463733565",
+    "1852363463733869",
+    "1852363463733960",
+    "1852363463734806",
+    "1852363463734908",
+    "1852363463735402",
+    "1852363463735976",
+    "1852363463736459",
+    "1852363463736748",
+    "1852363463737482",
     "2436926440577560177",
     "5059268543351284637",
     "5129083846350964831",
