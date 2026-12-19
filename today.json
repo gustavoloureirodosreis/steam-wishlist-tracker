@@ -1,186 +1,88 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T15:00:28+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T14:11:05+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "Hotfix 2, December 18",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737482",
-      "date": "2026-12-18T14:45:18+00:00",
-      "appid": 5064170,
-      "name": "Go Next!"
-    },
-    {
-      "title": "Art Overhauls and Overall Heart // Devlog #5",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736748",
-      "date": "2026-12-18T11:49:09+00:00",
-      "appid": 4891150,
-      "name": "Rogue Fortune"
-    },
-    {
-      "title": "Patch notes, December 18",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736459",
-      "date": "2026-12-18T10:33:05+00:00",
-      "appid": 5064170,
-      "name": "Go Next!"
-    },
-    {
-      "title": "Tales of the Abyss Reprise | ‘Tales of’ 30th Anniversary Finale Stream Premiere!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463735976",
-      "date": "2026-12-18T08:50:32+00:00",
-      "appid": 2574710,
-      "name": "Tales of the Abyss Reprise"
-    },
-    {
-      "title": "Update 0.7.5 – Unlock Level 14 and 10 New Curses and Blessings",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463735402",
-      "date": "2026-12-18T06:15:38+00:00",
+      "title": "Hotfix 0.7.5.6 | Card Display and Co-op Fixes, Controller Improvements",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740869",
+      "date": "2026-12-19T10:03:12+00:00",
       "appid": 2483700,
       "name": "HARMA"
     },
     {
-      "title": "Vote now! Onimusha: Way of the Sword nominated for \"Best Game You Suck At\"!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734908",
-      "date": "2026-12-18T03:00:05+00:00",
-      "appid": 2638890,
-      "name": "Onimusha: Way of the Sword"
+      "title": "ODD NEWS: ODDCORE 1.0 IS ON THE HORIZON!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740433",
+      "date": "2026-12-19T07:02:13+00:00",
+      "appid": 2896260,
+      "name": "ODDCORE"
     },
     {
-      "title": "1.0.0.261214 Hotfix",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734806",
-      "date": "2026-12-18T02:23:02+00:00",
-      "appid": 2552310,
-      "name": "Dungeon Inn"
+      "title": "Listen to the STRANGER THAN HEAVEN Theme Song NOW",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463739913",
+      "date": "2026-12-19T02:20:10+00:00",
+      "appid": 4260840,
+      "name": "STRANGER THAN HEAVEN"
     },
     {
-      "title": "Update notes for December 17",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733960",
-      "date": "2026-12-17T21:54:52+00:00",
-      "appid": 499170,
-      "name": "Order of the Sinking Star"
+      "title": "OUR DECEMBER PLAYTEST IS ENDING SOON… 😞",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738875",
+      "date": "2026-12-18T19:45:26+00:00",
+      "appid": 2713380,
+      "name": "Shadows of Chroma Tower"
     },
     {
-      "title": "You Got Us Nominated! Vote Probably Stolen for \"This Is My Job Now\"",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733869",
-      "date": "2026-12-17T21:28:17+00:00",
-      "appid": 4348910,
-      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim"
+      "title": "BioShock Community Roundup #1",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738672",
+      "date": "2026-12-18T18:50:36+00:00",
+      "appid": 4029400,
+      "name": "BioShock"
     },
     {
-      "title": "Combolands v1.1 - Localization Update",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733565",
-      "date": "2026-12-17T20:30:01+00:00",
-      "appid": 4075620,
-      "name": "Combolands: Roguelike Citybuilder"
-    },
-    {
-      "title": "🔧 New Act 1 Elite Variants [Experimental] & Bugfixes [Default] - v0.30.63948",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733547",
-      "date": "2026-12-17T20:28:29+00:00",
+      "title": "Hotfix - v0.30.64098",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738550",
+      "date": "2026-12-18T18:24:11+00:00",
       "appid": 1913120,
       "name": "Tears of Metal"
     },
     {
-      "title": "Driving Rogue Update 1.1.0 | Our Biggest Update Yet!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733234",
-      "date": "2026-12-17T19:30:45+00:00",
-      "appid": 3088700,
-      "name": "Driving Rogue"
+      "title": "New Gameplay Teaser",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737911",
+      "date": "2026-12-18T16:19:30+00:00",
+      "appid": 3166050,
+      "name": "Quite a Ride"
     },
     {
-      "title": "Happy Holidays!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732799",
-      "date": "2026-12-17T18:30:29+00:00",
-      "appid": 4113940,
-      "name": "Sovereign Tower"
-    },
-    {
-      "title": "The Winter Sale and a Brand-New Bundle have Arrived! ❄️",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732746",
-      "date": "2026-12-17T18:26:36+00:00",
-      "appid": 974480,
-      "name": "Echoes of Mystralia"
-    },
-    {
-      "title": "Rubinite is 25% off for a limited time in the Steam Winter Sale!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732571",
-      "date": "2026-12-17T18:13:05+00:00",
-      "appid": 1845250,
-      "name": "Rubinite"
-    },
-    {
-      "title": "Save 55% on 9 Kings",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732414",
-      "date": "2026-12-17T18:07:30+00:00",
-      "appid": 2784470,
-      "name": "9 Kings"
-    },
-    {
-      "title": "Playground Construction Diary: Sneak Peek to 1.0 Secrets",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731895",
-      "date": "2026-12-17T18:02:07+00:00",
-      "appid": 3617620,
-      "name": "My Card Is Better Than Your Card!"
-    },
-    {
-      "title": "Quick heads up on Enter the Gungeon 2",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730641",
-      "date": "2026-12-17T16:38:54+00:00",
-      "appid": 2339840,
-      "name": "Enter the Gungeon 2"
-    },
-    {
-      "title": "Guildrun December News",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730620",
-      "date": "2026-12-17T16:35:19+00:00",
-      "appid": 3669200,
-      "name": "Guildrun"
-    },
-    {
-      "title": "Go Next! Major update : The Dark Matter Update",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730459",
-      "date": "2026-12-17T16:12:17+00:00",
-      "appid": 5064170,
-      "name": "Go Next!"
+      "title": "Update notes for December 18 - Hotfix to December 17 update.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737679",
+      "date": "2026-12-18T15:32:36+00:00",
+      "appid": 499170,
+      "name": "Order of the Sinking Star"
     }
   ],
   "review_changes": [
     {
-      "appid": 3156770,
-      "name": "Witchfire",
-      "old_pct": 91,
-      "new_pct": 90,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-17"
-    },
-    {
       "appid": 1911610,
       "name": "Windblown",
-      "old_pct": 87,
-      "new_pct": 86,
+      "old_pct": 86,
+      "new_pct": 87,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-17"
+      "since": "2026-12-18"
     },
     {
-      "appid": 2784470,
-      "name": "9 Kings",
-      "old_pct": 95,
-      "new_pct": 96,
-      "old_label": "Overwhelmingly Positive",
-      "new_label": "Overwhelmingly Positive",
-      "since": "2026-12-17"
+      "appid": 2686570,
+      "name": "Waltz and Jam",
+      "old_pct": 93,
+      "new_pct": 92,
+      "old_label": "Very Positive",
+      "new_label": "Very Positive",
+      "since": "2026-12-18"
     }
   ],
-  "wishlist_added": [
-    {
-      "appid": 4938940,
-      "name": "Coinflict"
-    }
-  ],
+  "wishlist_added": [],
   "wishlist_removed": [],
   "fetch_failures": []
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-18T15:00:28+00:00",
+  "last_run": "2026-12-19T14:11:05+00:00",
   "wishlist": {
     "3156770": {
       "name": "Witchfire",
@@ -1060,6 +1060,13 @@
         "count": 2797,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": 96,
+        "count": 2753,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
       }
     ],
     "1799840": [
@@ -1291,6 +1298,13 @@
         "date": "2026-12-18",
         "pct": 96,
         "count": 11170,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": 96,
+        "count": 11112,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
       }
@@ -1526,6 +1540,13 @@
         "count": 193,
         "label": "Very Positive",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": 98,
+        "count": 194,
+        "label": "Very Positive",
+        "scope": "all"
       }
     ],
     "1911610": [
@@ -1757,6 +1778,13 @@
         "date": "2026-12-18",
         "pct": 86,
         "count": 96,
+        "label": "Very Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": 87,
+        "count": 102,
         "label": "Very Positive",
         "scope": "recent"
       }
@@ -1992,6 +2020,13 @@
         "count": 656,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": 90,
+        "count": 701,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "2552310": [
@@ -2221,6 +2256,13 @@
       },
       {
         "date": "2026-12-18",
+        "pct": 87,
+        "count": 57,
+        "label": "Very Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-19",
         "pct": 87,
         "count": 57,
         "label": "Very Positive",
@@ -2458,6 +2500,13 @@
         "count": 88,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": 97,
+        "count": 88,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "4075620": [
@@ -2689,6 +2738,13 @@
         "date": "2026-12-18",
         "pct": 97,
         "count": 368,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": 97,
+        "count": 375,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
       }
@@ -2924,6 +2980,13 @@
         "count": 1092,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": 97,
+        "count": 1094,
+        "label": "Overwhelmingly Positive",
+        "scope": "recent"
       }
     ],
     "1913120": [
@@ -3157,6 +3220,13 @@
         "count": 226,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": 92,
+        "count": 228,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "2640090": [
@@ -3386,6 +3456,13 @@
       },
       {
         "date": "2026-12-18",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-19",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -3623,6 +3700,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2769570": [
@@ -3852,6 +3936,13 @@
       },
       {
         "date": "2026-12-18",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-19",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -4089,6 +4180,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2210150": [
@@ -4318,6 +4416,13 @@
       },
       {
         "date": "2026-12-18",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-19",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -4555,6 +4660,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2487330": [
@@ -4784,6 +4896,13 @@
       },
       {
         "date": "2026-12-18",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-19",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -5021,6 +5140,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2156800": [
@@ -5254,6 +5380,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "3484950": [
@@ -5431,6 +5564,13 @@
         "date": "2026-12-18",
         "pct": 93,
         "count": 462,
+        "label": "Very Positive",
+        "scope": "all"
+      },
+      {
+        "date": "2026-12-19",
+        "pct": 92,
+        "count": 481,
         "label": "Very Positive",
         "scope": "all"
       }
@@ -7547,6 +7687,14 @@
     "1852363463736459",
     "1852363463736748",
     "1852363463737482",
+    "1852363463737679",
+    "1852363463737911",
+    "1852363463738550",
+    "1852363463738672",
+    "1852363463738875",
+    "1852363463739913",
+    "1852363463740433",
+    "1852363463740869",
     "2436926440577560177",
     "5059268543351284637",
     "5129083846350964831",
