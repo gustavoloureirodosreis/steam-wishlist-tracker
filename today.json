@@ -1,85 +1,54 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T14:11:05+00:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T14:32:59+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "Hotfix 0.7.5.6 | Card Display and Co-op Fixes, Controller Improvements",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740869",
-      "date": "2026-12-19T10:03:12+00:00",
-      "appid": 2483700,
-      "name": "HARMA"
-    },
-    {
-      "title": "ODD NEWS: ODDCORE 1.0 IS ON THE HORIZON!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740433",
-      "date": "2026-12-19T07:02:13+00:00",
-      "appid": 2896260,
-      "name": "ODDCORE"
-    },
-    {
-      "title": "Listen to the STRANGER THAN HEAVEN Theme Song NOW",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463739913",
-      "date": "2026-12-19T02:20:10+00:00",
-      "appid": 4260840,
-      "name": "STRANGER THAN HEAVEN"
-    },
-    {
-      "title": "OUR DECEMBER PLAYTEST IS ENDING SOON… 😞",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738875",
-      "date": "2026-12-18T19:45:26+00:00",
-      "appid": 2713380,
-      "name": "Shadows of Chroma Tower"
-    },
-    {
-      "title": "BioShock Community Roundup #1",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738672",
-      "date": "2026-12-18T18:50:36+00:00",
-      "appid": 4029400,
-      "name": "BioShock"
-    },
-    {
-      "title": "Hotfix - v0.30.64098",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738550",
-      "date": "2026-12-18T18:24:11+00:00",
-      "appid": 1913120,
-      "name": "Tears of Metal"
-    },
-    {
-      "title": "New Gameplay Teaser",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737911",
-      "date": "2026-12-18T16:19:30+00:00",
-      "appid": 3166050,
-      "name": "Quite a Ride"
-    },
-    {
-      "title": "Update notes for December 18 - Hotfix to December 17 update.",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737679",
-      "date": "2026-12-18T15:32:36+00:00",
-      "appid": 499170,
-      "name": "Order of the Sinking Star"
+      "title": "Patch notes, December 19",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463741641",
+      "date": "2026-12-19T15:26:24+00:00",
+      "appid": 5064170,
+      "name": "Go Next!"
     }
   ],
   "review_changes": [
     {
-      "appid": 1911610,
-      "name": "Windblown",
-      "old_pct": 86,
-      "new_pct": 87,
+      "appid": 3156770,
+      "name": "Witchfire",
+      "old_pct": 90,
+      "new_pct": 89,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-18"
+      "since": "2026-12-19"
+    },
+    {
+      "appid": 1911610,
+      "name": "Windblown",
+      "old_pct": 87,
+      "new_pct": 86,
+      "old_label": "Very Positive",
+      "new_label": "Very Positive",
+      "since": "2026-12-19"
     },
     {
       "appid": 2686570,
       "name": "Waltz and Jam",
-      "old_pct": 93,
-      "new_pct": 92,
+      "old_pct": 92,
+      "new_pct": 93,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-18"
+      "since": "2026-12-19"
+    },
+    {
+      "appid": 3088700,
+      "name": "Driving Rogue",
+      "old_pct": 97,
+      "new_pct": 96,
+      "old_label": "Very Positive",
+      "new_label": "Very Positive",
+      "since": "2026-12-19"
     }
   ],
   "wishlist_added": [],
