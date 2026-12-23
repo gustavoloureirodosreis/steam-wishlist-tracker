@@ -1,68 +1,40 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T15:53:02+00:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:48:15+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "🎄New Demo Update Before the Holidays, New Game in the New Year!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751745",
-      "date": "2026-12-22T15:06:21+00:00",
-      "appid": 2348250,
-      "name": "13Z: The Zodiac Trials"
+      "title": "Xmas Update is here!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463755242",
+      "date": "2026-12-23T12:57:03+00:00",
+      "appid": 4348910,
+      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim"
     },
     {
-      "title": "Hotfix r60198 — December 22th",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750699",
-      "date": "2026-12-22T09:22:46+00:00",
-      "appid": 2686570,
-      "name": "Waltz and Jam"
+      "title": "Holiday Update!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754856",
+      "date": "2026-12-23T11:01:26+00:00",
+      "appid": 4210390,
+      "name": "Volatiles"
     },
     {
-      "title": "Sign up for SEGA Accounts to get the Steel-Core Crowbar",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463749844",
-      "date": "2026-12-22T02:00:46+00:00",
-      "appid": 4260840,
-      "name": "STRANGER THAN HEAVEN"
+      "title": "Hotfix 0.7.5.8 – Co-op Spectating and Reconnection Fixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754462",
+      "date": "2026-12-23T08:59:37+00:00",
+      "appid": 2483700,
+      "name": "HARMA"
     },
     {
-      "title": "Progression and Ship Upgrades",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748908",
-      "date": "2026-12-21T19:15:09+00:00",
-      "appid": 1101370,
-      "name": "Wind Runners"
+      "title": "ODDCORE 1.0 will launch with CO-OP",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754356",
+      "date": "2026-12-23T08:25:33+00:00",
+      "appid": 2896260,
+      "name": "ODDCORE"
     }
   ],
-  "review_changes": [
-    {
-      "appid": 3156770,
-      "name": "Witchfire",
-      "old_pct": 88,
-      "new_pct": 87,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-21"
-    },
-    {
-      "appid": 2686570,
-      "name": "Waltz and Jam",
-      "old_pct": 93,
-      "new_pct": 92,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-21"
-    },
-    {
-      "appid": 3088700,
-      "name": "Driving Rogue",
-      "old_pct": 95,
-      "new_pct": 96,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-21"
-    }
-  ],
+  "review_changes": [],
   "wishlist_added": [],
   "wishlist_removed": [],
   "fetch_failures": []
