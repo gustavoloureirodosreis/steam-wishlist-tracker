@@ -1,90 +1,112 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T15:43:13+00:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:43:55+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "9 Kings News Roundup at the Hooded Horse Winter Publisher Sale",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759761",
-      "date": "2026-12-24T15:00:38+00:00",
-      "appid": 2784470,
-      "name": "9 Kings"
-    },
-    {
-      "title": "Small localization patch",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759573",
-      "date": "2026-12-24T14:04:14+00:00",
-      "appid": 4075620,
-      "name": "Combolands: Roguelike Citybuilder"
-    },
-    {
-      "title": "Nine More Languages Are Now in Beta",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463758860",
-      "date": "2026-12-24T10:28:13+00:00",
+      "title": "Hotfix 0.7.6.8 | Co-op Spectating, Voting, and UI Fixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762728",
+      "date": "2026-12-25T13:53:33+00:00",
       "appid": 2483700,
       "name": "HARMA"
     },
     {
-      "title": "A Year-End Thank You to Our Pilgrims and a First Look at 2027",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463758426",
-      "date": "2026-12-24T08:00:16+00:00",
-      "appid": 2686570,
-      "name": "Waltz and Jam"
-    },
-    {
-      "title": "Major Update 0.7.6 – Higher Torment Difficulty and New Bosses",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463758420",
-      "date": "2026-12-24T07:58:49+00:00",
+      "title": "Hotfix 0.7.6.7 | Combat, Co-op, and Event Fixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762128",
+      "date": "2026-12-25T09:37:13+00:00",
       "appid": 2483700,
       "name": "HARMA"
     },
     {
-      "title": "Dev Diary #7: Creating Wind With Magic",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463756749",
-      "date": "2026-12-23T19:25:01+00:00",
-      "appid": 1999930,
-      "name": "Never's End"
-    },
-    {
-      "title": "Post-launch Update: Four New Companions Join the Dungeon!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463756239",
-      "date": "2026-12-23T16:54:22+00:00",
-      "appid": 2026820,
-      "name": "Die in the Dungeon"
+      "title": "81monkeys Holiday Update!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463760870",
+      "date": "2026-12-24T21:45:50+00:00",
+      "appid": 2402470,
+      "name": "World of Anterra"
     }
   ],
   "review_changes": [
     {
-      "appid": 3156770,
-      "name": "Witchfire",
-      "old_pct": 87,
-      "new_pct": 86,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-23"
-    },
-    {
       "appid": 1911610,
       "name": "Windblown",
-      "old_pct": 86,
+      "old_pct": 85,
+      "new_pct": 84,
+      "old_label": "Very Positive",
+      "new_label": "Very Positive",
+      "since": "2026-12-24"
+    },
+    {
+      "appid": 2784470,
+      "name": "9 Kings",
+      "old_pct": 96,
+      "new_pct": 95,
+      "old_label": "Overwhelmingly Positive",
+      "new_label": "Overwhelmingly Positive",
+      "since": "2026-12-24"
+    },
+    {
+      "appid": 2552310,
+      "name": "Dungeon Inn",
+      "old_pct": 87,
       "new_pct": 85,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-23"
+      "since": "2026-12-24"
+    },
+    {
+      "appid": 1799840,
+      "name": "Queen's Domain",
+      "old_pct": 96,
+      "new_pct": 95,
+      "old_label": "Overwhelmingly Positive",
+      "new_label": "Overwhelmingly Positive",
+      "since": "2026-12-24"
+    },
+    {
+      "appid": 3088700,
+      "name": "Driving Rogue",
+      "old_pct": 96,
+      "new_pct": 95,
+      "old_label": "Very Positive",
+      "new_label": "Very Positive",
+      "since": "2026-12-24"
+    },
+    {
+      "appid": 4075620,
+      "name": "Combolands: Roguelike Citybuilder",
+      "old_pct": 96,
+      "new_pct": 95,
+      "old_label": "Overwhelmingly Positive",
+      "new_label": "Overwhelmingly Positive",
+      "since": "2026-12-24"
+    },
+    {
+      "appid": 4113940,
+      "name": "Sovereign Tower",
+      "old_pct": 97,
+      "new_pct": 96,
+      "old_label": "Overwhelmingly Positive",
+      "new_label": "Overwhelmingly Positive",
+      "since": "2026-12-24"
     },
     {
       "appid": 1913120,
       "name": "Tears of Metal",
-      "old_pct": 91,
-      "new_pct": 89,
+      "old_pct": 89,
+      "new_pct": 86,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-23"
+      "since": "2026-12-24"
     }
   ],
-  "wishlist_added": [],
+  "wishlist_added": [
+    {
+      "appid": 5764910,
+      "name": "Dez Mil (10,000)"
+    }
+  ],
   "wishlist_removed": [],
   "fetch_failures": []
 }
