@@ -1,79 +1,63 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T14:54:39+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T15:21:12+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "Update 1.4.3",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763643",
-      "date": "2026-12-25T20:10:09+00:00",
-      "appid": 2753900,
-      "name": "The King is Watching"
-    },
-    {
-      "title": "Go Next! The Christmas Update",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763290",
-      "date": "2026-12-25T17:38:55+00:00",
-      "appid": 5064170,
-      "name": "Go Next!"
+      "title": "Pony Island 2 | December Update",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463766180",
+      "date": "2026-12-26T19:10:49+00:00",
+      "appid": 2017940,
+      "name": "Pony Island 2: Panda Circus"
     }
   ],
   "review_changes": [
     {
-      "appid": 3156770,
-      "name": "Witchfire",
-      "old_pct": 86,
-      "new_pct": 85,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-25"
-    },
-    {
       "appid": 1911610,
       "name": "Windblown",
-      "old_pct": 84,
-      "new_pct": 83,
+      "old_pct": 83,
+      "new_pct": 82,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-25"
+      "since": "2026-12-26"
     },
     {
-      "appid": 2784470,
-      "name": "9 Kings",
+      "appid": 3991790,
+      "name": "Attack of the Astrals",
+      "old_pct": 98,
+      "new_pct": 98,
+      "old_label": "Very Positive",
+      "new_label": "Overwhelmingly Positive",
+      "since": "2026-12-26"
+    },
+    {
+      "appid": 4075620,
+      "name": "Combolands: Roguelike Citybuilder",
       "old_pct": 95,
       "new_pct": 94,
       "old_label": "Overwhelmingly Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-25"
+      "since": "2026-12-26"
     },
     {
-      "appid": 2552310,
-      "name": "Dungeon Inn",
-      "old_pct": 85,
-      "new_pct": 84,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-25"
-    },
-    {
-      "appid": 3088700,
-      "name": "Driving Rogue",
-      "old_pct": 95,
-      "new_pct": 96,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-25"
+      "appid": 4113940,
+      "name": "Sovereign Tower",
+      "old_pct": 96,
+      "new_pct": 95,
+      "old_label": "Overwhelmingly Positive",
+      "new_label": "Overwhelmingly Positive",
+      "since": "2026-12-26"
     },
     {
       "appid": 1913120,
       "name": "Tears of Metal",
-      "old_pct": 86,
-      "new_pct": 83,
+      "old_pct": 83,
+      "new_pct": 80,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-25"
+      "since": "2026-12-26"
     }
   ],
   "wishlist_added": [],
