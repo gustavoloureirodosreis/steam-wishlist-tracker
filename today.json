@@ -1,63 +1,73 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T15:21:12+00:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T19:01:17+00:00",
   "baseline": false,
   "controller_alerts": [],
   "release_date_changes": [],
   "new_announcements": [
     {
-      "title": "Pony Island 2 | December Update",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463766180",
-      "date": "2026-12-26T19:10:49+00:00",
-      "appid": 2017940,
-      "name": "Pony Island 2: Panda Circus"
+      "title": "Hotfix: New Version 5.3.1 (121.0f1)",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463771139",
+      "date": "2026-12-28T11:45:33+00:00",
+      "appid": 2026820,
+      "name": "Die in the Dungeon"
+    },
+    {
+      "title": "Announcing the Launch Event Winners!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463770603",
+      "date": "2026-12-28T08:00:07+00:00",
+      "appid": 2686570,
+      "name": "Waltz and Jam"
+    },
+    {
+      "title": "Hotfix 0.7.6.10 – Co-op Connection Fixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463770375",
+      "date": "2026-12-28T06:18:43+00:00",
+      "appid": 2483700,
+      "name": "HARMA"
+    },
+    {
+      "title": "Patch 1.0.3: The Scythe's Edge",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463769620",
+      "date": "2026-12-27T23:02:26+00:00",
+      "appid": 2471390,
+      "name": "BloodRush: Undying Wish"
+    },
+    {
+      "title": "Devlog December 26 - More Art revamp, New Class, Rebalance and a Surprise",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463769609",
+      "date": "2026-12-27T22:59:12+00:00",
+      "appid": 2004530,
+      "name": "Northern Saga"
     }
   ],
   "review_changes": [
     {
-      "appid": 1911610,
-      "name": "Windblown",
-      "old_pct": 83,
-      "new_pct": 82,
+      "appid": 2784470,
+      "name": "9 Kings",
+      "old_pct": 94,
+      "new_pct": 93,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-26"
+      "since": "2026-12-27"
     },
     {
-      "appid": 3991790,
-      "name": "Attack of the Astrals",
-      "old_pct": 98,
-      "new_pct": 98,
+      "appid": 2552310,
+      "name": "Dungeon Inn",
+      "old_pct": 84,
+      "new_pct": 83,
       "old_label": "Very Positive",
-      "new_label": "Overwhelmingly Positive",
-      "since": "2026-12-26"
+      "new_label": "Very Positive",
+      "since": "2026-12-27"
     },
     {
-      "appid": 4075620,
-      "name": "Combolands: Roguelike Citybuilder",
+      "appid": 1799840,
+      "name": "Queen's Domain",
       "old_pct": 95,
       "new_pct": 94,
       "old_label": "Overwhelmingly Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-26"
-    },
-    {
-      "appid": 4113940,
-      "name": "Sovereign Tower",
-      "old_pct": 96,
-      "new_pct": 95,
-      "old_label": "Overwhelmingly Positive",
-      "new_label": "Overwhelmingly Positive",
-      "since": "2026-12-26"
-    },
-    {
-      "appid": 1913120,
-      "name": "Tears of Metal",
-      "old_pct": 83,
-      "new_pct": 80,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-26"
+      "since": "2026-12-27"
     }
   ],
   "wishlist_added": [],
