@@ -1,31 +1,16 @@
 {
   "version": 1,
-  "last_run": "2026-12-31T16:25:34+00:00",
+  "last_run": "2027-01-01T16:42:12+00:00",
   "wishlist": {
-    "3156770": {
-      "name": "Witchfire",
-      "priority": 1,
-      "date_added": 1727227134
-    },
     "2640090": {
       "name": "Arcane Eats",
       "priority": 2,
       "date_added": 1749425364
     },
-    "1911610": {
-      "name": "Windblown",
-      "priority": 3,
-      "date_added": 1710763081
-    },
     "2686570": {
       "name": "Waltz and Jam",
       "priority": 4,
       "date_added": 1791491732
-    },
-    "2784470": {
-      "name": "9 Kings",
-      "priority": 5,
-      "date_added": 1740760843
     },
     "2552310": {
       "name": "Dungeon Inn",
@@ -51,11 +36,6 @@
       "name": "Combolands: Roguelike Citybuilder",
       "priority": 10,
       "date_added": 1786729899
-    },
-    "4113940": {
-      "name": "Sovereign Tower",
-      "priority": 11,
-      "date_added": 1782644671
     },
     "1913120": {
       "name": "Tears of Metal",
@@ -834,330 +814,6 @@
     }
   },
   "reviews": {
-    "2784470": [
-      {
-        "date": "2026-11-16",
-        "pct": 88,
-        "count": 630,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-17",
-        "pct": 87,
-        "count": 712,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-18",
-        "pct": 87,
-        "count": 759,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-19",
-        "pct": 87,
-        "count": 812,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-20",
-        "pct": 87,
-        "count": 848,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-21",
-        "pct": 87,
-        "count": 894,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-22",
-        "pct": 86,
-        "count": 935,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-23",
-        "pct": 87,
-        "count": 1062,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-24",
-        "pct": 92,
-        "count": 1862,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-25",
-        "pct": 93,
-        "count": 2267,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-26",
-        "pct": 94,
-        "count": 2553,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-27",
-        "pct": 94,
-        "count": 2723,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-28",
-        "pct": 94,
-        "count": 2888,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-29",
-        "pct": 94,
-        "count": 3033,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-30",
-        "pct": 94,
-        "count": 3157,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-01",
-        "pct": 94,
-        "count": 3154,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-02",
-        "pct": 94,
-        "count": 3169,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-03",
-        "pct": 94,
-        "count": 3181,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-04",
-        "pct": 94,
-        "count": 3190,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-05",
-        "pct": 94,
-        "count": 3201,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-06",
-        "pct": 94,
-        "count": 3217,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-07",
-        "pct": 94,
-        "count": 3232,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-08",
-        "pct": 94,
-        "count": 3240,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-09",
-        "pct": 94,
-        "count": 3231,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-10",
-        "pct": 94,
-        "count": 3222,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-11",
-        "pct": 94,
-        "count": 3223,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-12",
-        "pct": 94,
-        "count": 3224,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-13",
-        "pct": 94,
-        "count": 3195,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-14",
-        "pct": 94,
-        "count": 3094,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-15",
-        "pct": 95,
-        "count": 3003,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-16",
-        "pct": 95,
-        "count": 2913,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-17",
-        "pct": 95,
-        "count": 2862,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-18",
-        "pct": 96,
-        "count": 2797,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-19",
-        "pct": 96,
-        "count": 2753,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-20",
-        "pct": 96,
-        "count": 2713,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-21",
-        "pct": 96,
-        "count": 2681,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-22",
-        "pct": 96,
-        "count": 2635,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-23",
-        "pct": 96,
-        "count": 2608,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-24",
-        "pct": 96,
-        "count": 2306,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-25",
-        "pct": 95,
-        "count": 1615,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-26",
-        "pct": 94,
-        "count": 1253,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-27",
-        "pct": 94,
-        "count": 1018,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-28",
-        "pct": 93,
-        "count": 850,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-29",
-        "pct": 92,
-        "count": 696,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-30",
-        "pct": 91,
-        "count": 572,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-31",
-        "pct": 90,
-        "count": 513,
-        "label": "Very Positive",
-        "scope": "recent"
-      }
-    ],
     "1799840": [
       {
         "date": "2026-11-16",
@@ -1478,6 +1134,13 @@
         "date": "2026-12-31",
         "pct": 94,
         "count": 7355,
+        "label": "Very Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2027-01-01",
+        "pct": 94,
+        "count": 7378,
         "label": "Very Positive",
         "scope": "recent"
       }
@@ -1804,653 +1467,12 @@
         "count": 126,
         "label": "Overwhelmingly Positive",
         "scope": "recent"
-      }
-    ],
-    "1911610": [
-      {
-        "date": "2026-11-16",
-        "pct": 82,
-        "count": 90,
-        "label": "Very Positive",
-        "scope": "recent"
       },
       {
-        "date": "2026-11-17",
-        "pct": 82,
-        "count": 91,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-18",
-        "pct": 82,
-        "count": 90,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-19",
-        "pct": 84,
-        "count": 88,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-20",
-        "pct": 84,
-        "count": 85,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-21",
-        "pct": 84,
-        "count": 86,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-22",
-        "pct": 85,
-        "count": 87,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-23",
-        "pct": 87,
-        "count": 86,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-24",
-        "pct": 89,
-        "count": 92,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-25",
-        "pct": 89,
-        "count": 95,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-26",
-        "pct": 91,
-        "count": 93,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-27",
-        "pct": 93,
-        "count": 100,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-28",
-        "pct": 92,
-        "count": 95,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-29",
-        "pct": 92,
-        "count": 95,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-30",
-        "pct": 92,
-        "count": 97,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-01",
-        "pct": 93,
-        "count": 95,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-02",
-        "pct": 93,
-        "count": 91,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-03",
-        "pct": 94,
-        "count": 94,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-04",
-        "pct": 95,
-        "count": 93,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-05",
-        "pct": 95,
-        "count": 93,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-06",
-        "pct": 94,
-        "count": 92,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-07",
-        "pct": 95,
-        "count": 87,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-08",
-        "pct": 94,
-        "count": 86,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-09",
-        "pct": 93,
-        "count": 83,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-10",
-        "pct": 93,
-        "count": 83,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-11",
-        "pct": 94,
-        "count": 84,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-12",
-        "pct": 93,
-        "count": 88,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-13",
-        "pct": 91,
-        "count": 92,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-14",
-        "pct": 89,
-        "count": 95,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-15",
-        "pct": 89,
-        "count": 95,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-16",
-        "pct": 89,
-        "count": 95,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-17",
-        "pct": 87,
-        "count": 97,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-18",
-        "pct": 86,
-        "count": 96,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-19",
-        "pct": 87,
-        "count": 102,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-20",
-        "pct": 86,
-        "count": 104,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-21",
-        "pct": 86,
-        "count": 112,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-22",
-        "pct": 86,
-        "count": 113,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-23",
-        "pct": 86,
-        "count": 113,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-24",
-        "pct": 85,
-        "count": 112,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-25",
-        "pct": 84,
-        "count": 107,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-26",
-        "pct": 83,
-        "count": 112,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-27",
-        "pct": 82,
-        "count": 116,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-28",
-        "pct": 82,
-        "count": 117,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-29",
-        "pct": 82,
-        "count": 117,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-30",
-        "pct": 82,
-        "count": 122,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-31",
-        "pct": 83,
-        "count": 122,
-        "label": "Very Positive",
-        "scope": "recent"
-      }
-    ],
-    "3156770": [
-      {
-        "date": "2026-11-16",
-        "pct": 91,
-        "count": 213,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-17",
-        "pct": 91,
-        "count": 202,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-18",
-        "pct": 91,
-        "count": 198,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-19",
-        "pct": 92,
-        "count": 202,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-20",
-        "pct": 92,
-        "count": 200,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-21",
-        "pct": 93,
-        "count": 205,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-22",
-        "pct": 93,
-        "count": 213,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-23",
-        "pct": 92,
-        "count": 232,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-24",
-        "pct": 93,
-        "count": 263,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-25",
-        "pct": 94,
-        "count": 272,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-26",
-        "pct": 94,
-        "count": 291,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-27",
-        "pct": 95,
-        "count": 298,
+        "date": "2027-01-01",
+        "pct": 100,
+        "count": 118,
         "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-28",
-        "pct": 95,
-        "count": 307,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-29",
-        "pct": 95,
-        "count": 314,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-30",
-        "pct": 95,
-        "count": 319,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-01",
-        "pct": 95,
-        "count": 316,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-02",
-        "pct": 94,
-        "count": 313,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-03",
-        "pct": 94,
-        "count": 319,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-04",
-        "pct": 94,
-        "count": 332,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-05",
-        "pct": 94,
-        "count": 336,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-06",
-        "pct": 95,
-        "count": 340,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-07",
-        "pct": 94,
-        "count": 345,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-08",
-        "pct": 94,
-        "count": 341,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-09",
-        "pct": 94,
-        "count": 340,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-10",
-        "pct": 93,
-        "count": 330,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-11",
-        "pct": 94,
-        "count": 343,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-12",
-        "pct": 93,
-        "count": 375,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-13",
-        "pct": 92,
-        "count": 419,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-14",
-        "pct": 92,
-        "count": 468,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-15",
-        "pct": 92,
-        "count": 519,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-16",
-        "pct": 92,
-        "count": 555,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-17",
-        "pct": 91,
-        "count": 622,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-18",
-        "pct": 90,
-        "count": 656,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-19",
-        "pct": 90,
-        "count": 701,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-20",
-        "pct": 89,
-        "count": 746,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-21",
-        "pct": 88,
-        "count": 798,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-22",
-        "pct": 87,
-        "count": 851,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-23",
-        "pct": 87,
-        "count": 886,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-24",
-        "pct": 86,
-        "count": 915,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-25",
-        "pct": 86,
-        "count": 913,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-26",
-        "pct": 85,
-        "count": 928,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-27",
-        "pct": 85,
-        "count": 950,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-28",
-        "pct": 85,
-        "count": 979,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-29",
-        "pct": 85,
-        "count": 1014,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-30",
-        "pct": 85,
-        "count": 1047,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-31",
-        "pct": 84,
-        "count": 1102,
-        "label": "Very Positive",
         "scope": "recent"
       }
     ],
@@ -2772,6 +1794,13 @@
       },
       {
         "date": "2026-12-31",
+        "pct": 84,
+        "count": 25,
+        "label": "Very Positive",
+        "scope": "recent"
+      },
+      {
+        "date": "2027-01-01",
         "pct": 84,
         "count": 25,
         "label": "Very Positive",
@@ -3100,6 +2129,13 @@
         "count": 43,
         "label": "Very Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2027-01-01",
+        "pct": 93,
+        "count": 46,
+        "label": "Very Positive",
+        "scope": "recent"
       }
     ],
     "4075620": [
@@ -3424,328 +2460,11 @@
         "count": 192,
         "label": "Very Positive",
         "scope": "recent"
-      }
-    ],
-    "4113940": [
+      },
       {
-        "date": "2026-11-16",
+        "date": "2027-01-01",
         "pct": 93,
-        "count": 502,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-17",
-        "pct": 92,
-        "count": 482,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-18",
-        "pct": 92,
-        "count": 443,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-19",
-        "pct": 91,
-        "count": 424,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-20",
-        "pct": 91,
-        "count": 398,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-21",
-        "pct": 92,
-        "count": 389,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-22",
-        "pct": 92,
-        "count": 388,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-23",
-        "pct": 92,
-        "count": 408,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-24",
-        "pct": 95,
-        "count": 649,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-25",
-        "pct": 96,
-        "count": 765,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-26",
-        "pct": 96,
-        "count": 834,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-27",
-        "pct": 96,
-        "count": 890,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-28",
-        "pct": 97,
-        "count": 958,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-29",
-        "pct": 97,
-        "count": 1037,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-11-30",
-        "pct": 97,
-        "count": 1094,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-01",
-        "pct": 97,
-        "count": 1085,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-02",
-        "pct": 97,
-        "count": 1088,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-03",
-        "pct": 97,
-        "count": 1097,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-04",
-        "pct": 97,
-        "count": 1106,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-05",
-        "pct": 97,
-        "count": 1101,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-06",
-        "pct": 97,
-        "count": 1106,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-07",
-        "pct": 97,
-        "count": 1114,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-08",
-        "pct": 97,
-        "count": 1113,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-09",
-        "pct": 97,
-        "count": 1112,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-10",
-        "pct": 97,
-        "count": 1103,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-11",
-        "pct": 97,
-        "count": 1099,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-12",
-        "pct": 97,
-        "count": 1098,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-13",
-        "pct": 97,
-        "count": 1093,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-14",
-        "pct": 97,
-        "count": 1085,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-15",
-        "pct": 97,
-        "count": 1084,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-16",
-        "pct": 97,
-        "count": 1078,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-17",
-        "pct": 97,
-        "count": 1087,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-18",
-        "pct": 97,
-        "count": 1092,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-19",
-        "pct": 97,
-        "count": 1094,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-20",
-        "pct": 97,
-        "count": 1094,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-21",
-        "pct": 97,
-        "count": 1093,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-22",
-        "pct": 97,
-        "count": 1095,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-23",
-        "pct": 97,
-        "count": 1101,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-24",
-        "pct": 97,
-        "count": 1004,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-25",
-        "pct": 96,
-        "count": 779,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-26",
-        "pct": 96,
-        "count": 683,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-27",
-        "pct": 95,
-        "count": 607,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-28",
-        "pct": 95,
-        "count": 564,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-29",
-        "pct": 95,
-        "count": 504,
-        "label": "Overwhelmingly Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-30",
-        "pct": 94,
-        "count": 441,
-        "label": "Very Positive",
-        "scope": "recent"
-      },
-      {
-        "date": "2026-12-31",
-        "pct": 94,
-        "count": 409,
+        "count": 192,
         "label": "Very Positive",
         "scope": "recent"
       }
@@ -4072,6 +2791,13 @@
         "count": 85,
         "label": "Mostly Positive",
         "scope": "recent"
+      },
+      {
+        "date": "2027-01-01",
+        "pct": 77,
+        "count": 84,
+        "label": "Mostly Positive",
+        "scope": "recent"
       }
     ],
     "2640090": [
@@ -4392,6 +3118,13 @@
       },
       {
         "date": "2026-12-31",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2027-01-01",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -4720,6 +3453,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2027-01-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2769570": [
@@ -5040,6 +3780,13 @@
       },
       {
         "date": "2026-12-31",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2027-01-01",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -5368,6 +4115,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2027-01-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2210150": [
@@ -5688,6 +4442,13 @@
       },
       {
         "date": "2026-12-31",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2027-01-01",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -6016,6 +4777,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2027-01-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2487330": [
@@ -6336,6 +5104,13 @@
       },
       {
         "date": "2026-12-31",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2027-01-01",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -6664,6 +5439,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2027-01-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "2156800": [
@@ -6988,6 +5770,13 @@
         "count": null,
         "label": "No user reviews",
         "scope": "all"
+      },
+      {
+        "date": "2027-01-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
       }
     ],
     "3484950": [
@@ -7063,6 +5852,13 @@
       },
       {
         "date": "2026-12-04",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      },
+      {
+        "date": "2027-01-01",
         "pct": null,
         "count": null,
         "label": "No user reviews",
@@ -7257,6 +6053,40 @@
         "pct": 91,
         "count": 623,
         "label": "Very Positive",
+        "scope": "all"
+      },
+      {
+        "date": "2027-01-01",
+        "pct": 92,
+        "count": 631,
+        "label": "Very Positive",
+        "scope": "all"
+      }
+    ],
+    "2843060": [
+      {
+        "date": "2027-01-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      }
+    ],
+    "1884870": [
+      {
+        "date": "2027-01-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
+        "scope": "all"
+      }
+    ],
+    "2649560": [
+      {
+        "date": "2027-01-01",
+        "pct": null,
+        "count": null,
+        "label": "No user reviews",
         "scope": "all"
       }
     ]
@@ -7465,7 +6295,7 @@
     },
     "4198020": {
       "name": "Fame Or Folly",
-      "date": "Coming soon",
+      "date": "2027",
       "since": "2026-11-16"
     },
     "2024600": {
@@ -7926,9 +6756,20 @@
     "release:3211720:Apr 2, 2027",
     "release:3346320:2027",
     "release:3367950:Jan 29, 2027",
-    "release:3967230:January 2027"
+    "release:3967230:January 2027",
+    "release:4198020:2027"
   ],
   "alert_log": [
+    {
+      "date": "2027-01-01",
+      "type": "release",
+      "appid": 4198020,
+      "name": "Fame Or Folly",
+      "old": "Coming soon",
+      "new": "2027",
+      "firm": false,
+      "message": "Fame Or Folly: release date 'Coming soon' → '2027'"
+    },
     {
       "date": "2026-12-30",
       "type": "release",
@@ -9448,6 +8289,9 @@
     "1852363463781867",
     "1852363463782162",
     "1852363463782543",
+    "1852363463782977",
+    "1852363463784013",
+    "1852363463785231",
     "2436926440577560177",
     "5059268543351284637",
     "5129083846350964831",

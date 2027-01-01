@@ -1,112 +1,79 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T16:25:34+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:42:12+00:00",
   "baseline": false,
   "controller_alerts": [],
-  "release_date_changes": [],
+  "release_date_changes": [
+    {
+      "appid": 4198020,
+      "name": "Fame Or Folly",
+      "old": "Coming soon",
+      "new": "2027",
+      "firm": false,
+      "message": "Fame Or Folly: release date 'Coming soon' → '2027'"
+    }
+  ],
   "new_announcements": [
     {
-      "title": "🐔 A Year of Clucks: Happy New Year 2027!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463782543",
-      "date": "2026-12-31T16:00:12+00:00",
-      "appid": 4128840,
-      "name": "All Army Attack"
-    },
-    {
-      "title": "Hotfix 0.7.6.17 | Decay and Star Fixes, Clearer Fusion Text",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463782162",
-      "date": "2026-12-31T14:20:48+00:00",
+      "title": "Hotfix 0.7.6.18 | Card Effects, Artifact Bonuses, and Event Display Fixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463785231",
+      "date": "2027-01-01T14:15:36+00:00",
       "appid": 2483700,
       "name": "HARMA"
     },
     {
-      "title": "Unlocking Final Boss Cards and End of Year Progress",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781867",
-      "date": "2026-12-31T12:50:33+00:00",
-      "appid": 3858030,
-      "name": "Immortal Coil"
+      "title": "Happy New Year! See You in Early Access on January 8!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463784013",
+      "date": "2027-01-01T03:00:45+00:00",
+      "appid": 3470500,
+      "name": "Ember and Blade"
     },
     {
-      "title": "Dev Diary New Year Special: Let's Talk About 2027",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781737",
-      "date": "2026-12-31T12:00:59+00:00",
-      "appid": 4061170,
-      "name": "SlashZero"
-    },
-    {
-      "title": "🌙 Last Moon - Release Window & Development Update",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781545",
-      "date": "2026-12-31T10:46:44+00:00",
-      "appid": 1108600,
-      "name": "Last Moon"
+      "title": "Regular Update - v0.2.6",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463782977",
+      "date": "2026-12-31T18:15:39+00:00",
+      "appid": 2671450,
+      "name": "E-Lich: Corporate Souls"
     }
   ],
   "review_changes": [
     {
-      "appid": 3156770,
-      "name": "Witchfire",
-      "old_pct": 85,
-      "new_pct": 84,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-30"
-    },
-    {
-      "appid": 1911610,
-      "name": "Windblown",
-      "old_pct": 82,
-      "new_pct": 83,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-30"
-    },
-    {
       "appid": 2686570,
       "name": "Waltz and Jam",
-      "old_pct": 92,
-      "new_pct": 91,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-30"
-    },
-    {
-      "appid": 2784470,
-      "name": "9 Kings",
       "old_pct": 91,
-      "new_pct": 90,
+      "new_pct": 92,
       "old_label": "Very Positive",
       "new_label": "Very Positive",
-      "since": "2026-12-30"
-    },
-    {
-      "appid": 2552310,
-      "name": "Dungeon Inn",
-      "old_pct": 85,
-      "new_pct": 84,
-      "old_label": "Very Positive",
-      "new_label": "Very Positive",
-      "since": "2026-12-30"
+      "since": "2026-12-31"
     },
     {
       "appid": 3991790,
       "name": "Attack of the Astrals",
-      "old_pct": 97,
-      "new_pct": 99,
+      "old_pct": 99,
+      "new_pct": 100,
       "old_label": "Overwhelmingly Positive",
       "new_label": "Overwhelmingly Positive",
-      "since": "2026-12-30"
-    },
-    {
-      "appid": 1913120,
-      "name": "Tears of Metal",
-      "old_pct": 78,
-      "new_pct": 77,
-      "old_label": "Mostly Positive",
-      "new_label": "Mostly Positive",
-      "since": "2026-12-30"
+      "since": "2026-12-31"
     }
   ],
   "wishlist_added": [],
-  "wishlist_removed": [],
+  "wishlist_removed": [
+    {
+      "appid": 3156770,
+      "name": "Witchfire"
+    },
+    {
+      "appid": 1911610,
+      "name": "Windblown"
+    },
+    {
+      "appid": 2784470,
+      "name": "9 Kings"
+    },
+    {
+      "appid": 4113940,
+      "name": "Sovereign Tower"
+    }
+  ],
   "fetch_failures": []
 }
